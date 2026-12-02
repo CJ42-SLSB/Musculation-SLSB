@@ -1,0 +1,1 @@
+window.MUSCU_CUSTOM = {};
