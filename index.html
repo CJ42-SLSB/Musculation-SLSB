@@ -4,4 +4,65 @@
 .demo-panel{border:1px solid var(--line);border-radius:16px;background:#fff;padding:12px;margin:12px 0}.demo-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;font-size:.88rem}.media-tag{font-size:.72rem;color:var(--d);background:#e8f1fb;padding:5px 8px;border-radius:20px;white-space:nowrap}.demo-video{max-height:370px;background:#101b2c;aspect-ratio:16/9}.media-credit{font-size:.7rem;color:var(--muted);margin:0}.prototype-demo{border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0;background:#f8fafc}.prototype-demo summary{cursor:pointer;font-weight:650;font-size:.86rem}.prototype-demo img{margin-top:10px}.external-ref{font-size:.79rem;line-height:1.5}.external-ref a{color:var(--d);font-weight:650}.external-ref span{color:var(--muted)}
 .demo-static{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;background:#111b2d;border-radius:10px;} .demo-poses{max-height:360px;background:#111318;width:100%;object-fit:contain;}@media(prefers-reduced-motion:reduce){.demo-poses{max-height:300px}}
 .warmup{background:#f1f7fc;border-color:#bccee1}.warmup li{padding:.32rem 0}.warmup h2{margin-bottom:0}.set input[type=checkbox]{width:1.25rem;height:1.25rem;flex:none;margin:0}
-</style></head><body><header class="top"><img class="appmark" src="icon-192.png" alt=""/><div class="brand"><small>LA SALLE 42 · EPS</small>Musculation</div><div class="status" id="status">V0.8.0 · sans compte</div></header><nav class="nav" aria-label="Navigation"><button data-page="home">Accueil</button><button data-page="mobiles">Mobiles</button><button data-page="library">Exercices</button><button data-page="session">Ma séance</button></nav><main id="main"></main><div id="modal"></div><script src="catalogue.js"></script><script src="media.js"></script><script src="custom-media.js"></script><script src="warmup.js"></script><script src="pro-data.js"></script><script src="pro-visuels.js"></script><script src="pro.js"></script><script src="app.js"></script></body></html>
+/* Tableau de bord 2de pro, isolé du parcours Terminale. */
+.pro-session {--pro-blue:#163157;--pro-accent:#315da4;--pro-pale:#eef4fd;--pro-line:#d5e0ed}
+.pro-session .card {padding:clamp(15px,3vw,24px);margin-bottom:16px}
+.pro-session h2 {margin:0;line-height:1.2}
+.pro-session label {color:var(--ink);font-weight:650}
+.pro-hero {display:grid;grid-template-columns:1fr minmax(100px,160px);gap:18px;align-items:end;background:var(--pro-blue);border-radius:20px;padding:clamp(17px,4vw,27px);color:white;margin-bottom:16px}
+.pro-hero .eyebrow {color:#ffd765}
+.pro-hero h1 {font-size:clamp(2.2rem,7vw,3.8rem);margin:0;line-height:1}
+.pro-hero p:last-child {color:#eef5ff;margin:8px 0 0}
+.pro-hero label {color:white}
+.pro-hero select,.pro-setup input {font-size:1rem}
+.pro-setup h2 {margin-bottom:12px}
+.pro-plan summary {cursor:pointer;font-weight:800;min-height:26px}
+.pro-plan ul {display:flex;flex-wrap:wrap;list-style:none;padding:0;gap:8px;margin:12px 0 0}
+.pro-plan li {background:#f2f6fb;padding:6px 9px;border-radius:8px;font-size:.9rem}
+.pro-section-head {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.pro-section-head h2 {margin:0}
+.pro-session .pill {font-size:.79rem}
+.pro-session .pro-target {background:#e2edff;color:#203e6e}
+.pro-description {color:#455c76;margin:9px 0 14px}
+.pro-options,.pro-logs {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pro-option {background:#f9fbfe;border:1px solid var(--pro-line);border-radius:13px;overflow:hidden;padding:0 10px 8px;display:flex;flex-direction:column;align-items:flex-start}
+.pro-option.is-selected,.pro-mobile.is-selected {background:#eaf2fe;border-color:#4169a4;box-shadow:inset 0 0 0 1px #4169a4}
+.pro-choice {background:transparent;color:var(--ink);display:flex;gap:9px;align-items:center;text-align:left;width:100%;padding:10px 0;flex:1}
+.pro-choice-letter {flex:none;display:grid;place-items:center;min-width:26px;height:26px;border-radius:50%;background:#e3ebf7;color:#203d65;font-size:.83rem}
+.is-selected .pro-choice-letter {background:#204b84;color:white}
+.pro-option .secondary {background:transparent;color:#244c7f;text-decoration:underline;text-underline-offset:2px;padding:4px 1px;font-size:.88rem;min-height:44px}
+.pro-cue {background:#f2f6fb;border-left:3px solid #7998c1;border-radius:7px;padding:10px 13px;margin:13px 0}
+.pro-cue p {margin:0}
+.pro-cue p+p {margin-top:5px}
+.pro-mobiles {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pro-mobile {background:#f8fbff;border:1px solid var(--pro-line);color:var(--ink);text-align:left;padding:10px 12px}
+.pro-mobile small {display:block;color:#334e73;font-size:.83rem;margin-bottom:3px}
+.pro-mobile strong {display:block}
+.pro-clock {background:#edf4ff;border:1px solid #b5c9e6;border-radius:12px;padding:11px 13px;margin:13px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}
+.pro-clock[data-state=rest] {background:#e7f5eb;border-color:#a1c9ad}
+.pro-clock[data-state=paused] {background:#fff2d6;border-color:#e1c785}
+.pro-clock[data-state=done] {background:#eff3f7}
+.pro-clock-read,.pro-clock-actions {display:flex;align-items:center;gap:10px}
+.pro-clock-read {min-width:0}
+.pro-clock-read strong {display:block}
+.pro-clock-read div div {font-size:.88rem}
+.pro-clock-actions {flex-wrap:wrap;gap:6px}
+.pro-clock-actions button {font-size:.84rem;padding:6px 10px}
+.pro-clock-time {font-variant-numeric:tabular-nums;font-weight:850;font-size:clamp(1.65rem,5vw,2.4rem);line-height:1;letter-spacing:-.05em;min-width:2.55em}
+.pro-sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pro-log {border:1px solid var(--pro-line);border-radius:11px;overflow:hidden;margin-top:3px;min-width:0}
+.pro-log h3 {background:var(--pro-blue);color:white;margin:0;padding:9px 12px;overflow-wrap:anywhere}
+.pro-log .pro-table {width:100%;table-layout:auto;margin:0;border-collapse:collapse;font-size:.92rem}
+.pro-table th,.pro-table td {text-align:center;padding:3px 6px}
+.pro-table thead th {padding:8px 5px}
+.pro-table tr th:first-child {white-space:nowrap}
+.pro-table td input:not([type=checkbox]) {display:block;min-width:0;max-width:5rem;margin:0 auto;text-align:center;padding:6px;min-height:42px;font-size:1rem}
+.pro-table .pro-check {min-height:44px;min-width:44px;display:grid;place-items:center;margin:0;cursor:pointer}
+.pro-table input[type=checkbox] {width:20px;height:20px;margin:0;accent-color:#204b84}
+.pro-detail .pro-figure {display:grid;place-items:center;background:#f7faff}
+.pro-detail .pro-figure svg {display:block;width:100%;height:auto;max-width:620px;max-height:365px}
+.pro-review table {min-width:0} .pro-review th,.pro-review td {padding:6px;overflow-wrap:anywhere}
+.review [data-pro-name] {overflow-wrap:anywhere}
+@media(max-width:680px){.pro-clock{grid-template-columns:1fr}.pro-mobiles{grid-template-columns:1fr}}
+@media(max-width:540px){.pro-options,.pro-logs{grid-template-columns:1fr}.pro-hero{grid-template-columns:1fr}.pro-hero label{max-width:160px}.pro-session .fields{grid-template-columns:1fr}}
+</style></head><body><header class="top"><img class="appmark" src="icon-192.png" alt=""/><div class="brand"><small>LA SALLE 42 · EPS</small>Musculation</div><div class="status" id="status">V0.8.1 · sans compte</div></header><nav class="nav" aria-label="Navigation"><button data-page="home">Accueil</button><button data-page="mobiles">Mobiles</button><button data-page="library">Exercices</button><button data-page="session">Ma séance</button></nav><main id="main"></main><div id="modal"></div><script src="catalogue.js"></script><script src="media.js"></script><script src="custom-media.js"></script><script src="warmup.js"></script><script src="pro-data.js"></script><script src="pro-visuels.js"></script><script src="pro.js"></script><script src="app.js"></script></body></html>
