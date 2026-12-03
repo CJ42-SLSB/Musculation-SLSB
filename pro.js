@@ -271,7 +271,7 @@
       <p>Un mobile par binôme. Un exercice parmi deux à chaque bloc.</p></div>
       <label>Séance<select aria-label="Séance" onchange="SLSBPro.selectLesson(this.value)">${lessons().map(l=>`<option value="${h(l.id)}" ${l.id===s.id?'selected':''}>${h(l.label)}</option>`).join('')}</select></label></section>
     <section class="card pro-setup"><h2>Le binôme</h2><div class="fields">
-    ${['A','B'].map(who=>`<label>Prénom · élève ${who}<input maxlength="32" autocomplete="off" value="${h(d.pupils[who])}" oninput="SLSBPro.setPerson('${who}',this.value)" placeholder="Facultatif"></label>`).join('')}
+    ${['A','B'].map(who=>`<label>Prénom ou code · élève ${who}<input maxlength="32" autocomplete="off" value="${h(d.pupils[who])}" oninput="SLSBPro.setPerson('${who}',this.value)" placeholder="Facultatif"></label>`).join('')}
     </div></section>
     <details class="card pro-plan"><summary>Plan des 90 minutes</summary><ul>${plan.map(([duration,activity])=>`<li><strong>${h(duration)}</strong> ${h(activity)}</li>`).join('')}</ul></details>
     ${warmup(s,d)}
@@ -299,6 +299,12 @@
         })
       }))};
   }
+  function pdfFilename(lesson,d) {
+    const safePart = value => String(value??'').normalize('NFC').trim()
+      .replace(/[^\p{L}\p{M}\p{N}-]+/gu,'-').replace(/-+/g,'-').replace(/^-|-$/g,'');
+    const ids=['A','B'].map(who=>safePart(d.pupils[who])).filter(Boolean);
+    return ['Compte-rendu','2PRO',safePart(lesson.label),...ids].join('-')+'.pdf';
+  }
   let pdfUrl='';
   async function sharePDF() {
     const status=document.getElementById('pro-pdf-status'), links=document.getElementById('pro-pdf-links');
@@ -308,13 +314,13 @@
     let file, share;
     try {
       const blob=window.SLSBProPDF.build(reportData(lesson,draft()));
-      const filename='Compte-rendu-2PRO-'+lesson.label+'.pdf';
+      const filename=pdfFilename(lesson,draft());
       if(pdfUrl)URL.revokeObjectURL(pdfUrl);
       pdfUrl=URL.createObjectURL(blob);
       open.href=download.href=pdfUrl;
       download.download=filename;
       links.hidden=false;
-      status.textContent='PDF prêt. Ouvre-le ou télécharge-le.';
+      status.textContent='PDF prêt : '+filename;
       try {
         if(typeof File==='function' && typeof navigator.share==='function' && typeof navigator.canShare==='function') {
           file=new File([blob],filename,{type:'application/pdf'});
