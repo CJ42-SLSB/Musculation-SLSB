@@ -1,6 +1,6 @@
 window.MUSCU_DATA = {
   "schema": 1,
-  "revision": "0.7.1",
+  "revision": "0.8.0",
   "library": {
     "P000": {
       "id": "P000",
@@ -34,39 +34,6 @@ window.MUSCU_DATA = {
       "avoid": "Genou qui rentre, perte d’équilibre",
       "photo": "",
       "muscle": "Quadriceps"
-    },
-    "P010": {
-      "id": "P010",
-      "name": "Leg curl debout élastique",
-      "unilateral": true,
-      "iso": false,
-      "complement": true,
-      "do": "Cuisse immobile, talon vers fesse",
-      "avoid": "Cambrer ou lancer la jambe",
-      "photo": "",
-      "muscle": "Ischio-jambiers"
-    },
-    "P011": {
-      "id": "P011",
-      "name": "Leg curl assis élastique",
-      "unilateral": false,
-      "iso": false,
-      "complement": true,
-      "do": "Bassin stable, retour freiné",
-      "avoid": "Décoller la cuisse, lâcher l’élastique",
-      "photo": "",
-      "muscle": "Ischio-jambiers"
-    },
-    "P012": {
-      "id": "P012",
-      "name": "Leg curl ventral élastique",
-      "unilateral": false,
-      "iso": false,
-      "complement": true,
-      "do": "Bassin au sol, flexion du genou",
-      "avoid": "Creuser le dos, à-coups",
-      "photo": "",
-      "muscle": "Ischio-jambiers"
     },
     "P100": {
       "id": "P100",
@@ -1057,6 +1024,39 @@ window.MUSCU_DATA = {
       "avoid": "Descendre trop loin ou cambrer",
       "photo": "",
       "muscle": "Grand dorsal / grand rond"
+    },
+    "P013": {
+      "id": "P013",
+      "name": "Soulevé de terre roumain aux haltères",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Commence léger. Recule les hanches, garde les haltères près des jambes et remonte vite sans à-coup. Maximum : 10 kg par main (20 kg au total). Au plafond, si le geste reste facile et vif, essaie l’appui décalé avec moins de poids.",
+      "avoid": "Arrondir le dos, cambrer en haut, dépasser 10 kg par main ou poursuivre si la remontée ralentit.",
+      "photo": "",
+      "muscle": "Ischio-jambiers"
+    },
+    "P014": {
+      "id": "P014",
+      "name": "Pont ischios sur une jambe, avant-pied sur mini-step",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Pose l’avant-pied loin du bassin sur un mini-step stable, genou légèrement fléchi. Monte le bassin sans le tourner. Une fois stable, maintiens un haltère léger au bassin. Si l’appui bouge ou si le mollet limite, essaie pied à plat à la même distance.",
+      "avoid": "Prendre appui sur le bord du step, relever le bassin en cambrant ou charger tant que l’appui et le bassin ne restent pas stables.",
+      "photo": "",
+      "muscle": "Ischio-jambiers"
+    },
+    "P015": {
+      "id": "P015",
+      "name": "Nordic ischios assisté",
+      "unilateral": false,
+      "iso": false,
+      "complement": true,
+      "do": "À genoux sur un tapis, chevilles maintenues et mains prêtes devant toi, bascule vers l’avant en bloc. Freine sur une courte amplitude : tes ischios travaillent en s’allongeant. Aide-toi des mains pour revenir.",
+      "avoid": "Partir sans maintien fiable des chevilles, te laisser tomber, plier les hanches pour tricher ou chercher une descente explosive.",
+      "photo": "",
+      "muscle": "Ischio-jambiers"
     }
   },
   "sequences": [
@@ -1095,7 +1095,7 @@ window.MUSCU_DATA = {
           "couples": [
             {
               "id": "0",
-              "name": "Genou",
+              "name": "Cuisse : quadriceps / ischio-jambiers",
               "groups": [
                 {
                   "name": "Quadriceps",
@@ -1110,9 +1110,9 @@ window.MUSCU_DATA = {
                   "name": "Ischio-jambiers",
                   "photo": "",
                   "ids": [
-                    "P010",
-                    "P011",
-                    "P012"
+                    "P013",
+                    "P014",
+                    "P015"
                   ]
                 }
               ]
