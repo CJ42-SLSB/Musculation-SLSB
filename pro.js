@@ -179,7 +179,7 @@
       <button class="lime" onclick="SLSBPro.goSession()">Ouvrir ma séance →</button></section>
       <div class="grid two"><article class="card"><h2>Les trois mobiles</h2><p class="muted">Puissance, développement musculaire, renforcement santé.</p><button class="secondary" onclick="go('mobiles')">Voir les mobiles</button></article>
       <article class="card"><h2>Les exercices</h2><p class="muted">Consignes, variantes et positions de départ quand elles sont fiables.</p><button class="secondary" onclick="go('library')">Ouvrir le catalogue</button></article></div>
-      <div class="notice">Aucun compte. Le brouillon reste dans cet onglet. Avant de le fermer, conserve la fiche avec le bouton « Imprimer / enregistrer en PDF ».</div>`;
+      <div class="notice">Aucun compte. Le brouillon reste dans cet onglet. Avant de le fermer, conserve la fiche avec le bouton « Créer le PDF ».</div>`;
   }
   function mobiles() {
     return `<p class="eyebrow">Choisir son effet</p><h1>Les mobiles de 2de pro</h1>
@@ -285,6 +285,50 @@
       ${['A','B'].map(who=>`<div><h3>${nameTag(who)}</h3><label>Le conseil de mon coach<textarea maxlength="600" oninput="SLSBPro.setNote('coach${who}',this.value)">${h(d.notes['coach'+who]||'')}</textarea></label><label>Ce que je garde ou j’ajuste<textarea maxlength="600" oninput="SLSBPro.setNote('bilan${who}',this.value)">${h(d.notes['bilan'+who]||'')}</textarea></label></div>`).join('')}</div>
       <div class="row spread" style="margin-top:14px"><button class="danger small" onclick="SLSBPro.clearDraft()">Effacer ce brouillon</button><button class="primary" onclick="SLSBPro.setView('review')">Voir mon compte rendu →</button></div></section></div>`;
   }
+  function reportData(s,d) {
+    const k=mode();
+    return {lesson:s.label,mobile:mobile()?mobile().name+' · '+mobile().method:'Non choisi',
+      pupils:['A','B'].map(who=>({name:personName(who),coach:d.notes['coach'+who]||'',bilan:d.notes['bilan'+who]||'',
+        entries:s.groups.map(g=>{
+          const id=d.selected[g.id], track=mainGroups.has(g.id)||g.id==='mobilite';
+          const rows=id&&track?rowsFor(g.id,id,who,false):[];
+          return {group:g.label,exercise:exFor(id)?.name||'Non choisi',rows:[0,1,2,3].map(i=>{
+            const q=rows[i];if(!q?.done&&!q?.value)return '—';
+            return (q.done?q.value?'✓ ':'Fait':'')+(q.value?q.value+(k==='hold'?' s':' reps'):'');
+          })};
+        })
+      }))};
+  }
+  let pdfUrl='';
+  async function sharePDF() {
+    const status=document.getElementById('pro-pdf-status'), links=document.getElementById('pro-pdf-links');
+    const open=document.getElementById('pro-pdf-open'), download=document.getElementById('pro-pdf-download');
+    const lesson=current();
+    if(!status||!links||!open||!download||!lesson)return;
+    let file, share;
+    try {
+      const blob=window.SLSBProPDF.build(reportData(lesson,draft()));
+      const filename='Compte-rendu-2PRO-'+lesson.label+'.pdf';
+      if(pdfUrl)URL.revokeObjectURL(pdfUrl);
+      pdfUrl=URL.createObjectURL(blob);
+      open.href=download.href=pdfUrl;
+      download.download=filename;
+      links.hidden=false;
+      status.textContent='PDF prêt. Ouvre-le ou télécharge-le.';
+      try {
+        if(typeof File==='function' && typeof navigator.share==='function' && typeof navigator.canShare==='function') {
+          file=new File([blob],filename,{type:'application/pdf'});
+          if(navigator.canShare({files:[file]}))share=navigator.share({files:[file]});
+        }
+      } catch(_) { /* Les liens restent disponibles. */ }
+    } catch (e) {
+      status.textContent='Le PDF n’a pas pu être créé. Tes saisies sont toujours là.';
+      return;
+    }
+    if(!share)return;
+    try {await share;}
+    catch(e){if(e?.name!=='AbortError')status.textContent='Le partage direct est indisponible. Ouvre ou télécharge le PDF.';}
+  }
   function review(s,d) {
     const k=mode(), groups=s.groups||[];
     const choices=groups.map(g=>`<li><strong>${h(g.label)} :</strong> ${h(exFor(d.selected[g.id])?.name || 'non choisi')}</li>`).join('');
@@ -297,11 +341,13 @@
       <p style="white-space:pre-wrap"><strong>Conseil du coach :</strong> ${h(d.notes['coach'+who]||'—')}</p><p style="white-space:pre-wrap"><strong>À retenir :</strong> ${h(d.notes['bilan'+who]||'—')}</p></section>`).join('');
     return `<section class="card review pro-review"><p class="eyebrow">EPS · 2de PRO</p><h1>Compte rendu du binôme</h1><h2>${h(s.label)}</h2><p><strong>Mobile :</strong> ${h(mobile()?.name||'non choisi')}${mobile()?' · '+h(mobile().method):''}</p>
       <ul>${choices}</ul>${training}</section><div class="row noprint"><button class="secondary" onclick="SLSBPro.setView('session')">← Retour à la séance</button>
-      <button class="primary" onclick="window.print()">Imprimer / enregistrer en PDF</button></div><p class="help noprint">Sur iPad, utilise le menu de partage de l’aperçu d’impression pour enregistrer dans Fichiers.</p>`;
+      <button class="primary" onclick="SLSBPro.sharePDF()">Créer le PDF</button></div>
+      <div id="pro-pdf-links" class="row noprint pro-pdf-exports" hidden><a id="pro-pdf-open" target="_blank" rel="noopener">Ouvrir le PDF</a><a id="pro-pdf-download">Télécharger le PDF</a></div>
+      <p class="help noprint" id="pro-pdf-status" role="status">Sur iPad, choisis « Enregistrer dans Fichiers » dans le menu Partager. Pour imprimer, ouvre le PDF puis choisis « Imprimer ».</p>`;
   }
   function renderPage(p) {
     if (!data()) return '<div class="notice">La séquence de 2de pro n’a pas pu être chargée.</div>';
     return p==='home'?home():p==='mobiles'?mobiles():p==='library'?library():session();
   }
-  window.SLSBPro = {render:renderPage,closeDetail,openDetail,selectLesson,selectMobile,pick,setPerson,setNote,record,setView,clearDraft,goSession,timerAction,suspend,afterRender:()=>{lastAnnouncement='';tick();}};
+  window.SLSBPro = {render:renderPage,closeDetail,openDetail,selectLesson,selectMobile,pick,setPerson,setNote,record,setView,clearDraft,goSession,timerAction,suspend,sharePDF,afterRender:()=>{lastAnnouncement='';tick();}};
 })();
