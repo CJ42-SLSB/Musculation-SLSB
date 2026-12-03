@@ -1,6 +1,6 @@
 window.MUSCU_DATA = {
   "schema": 1,
-  "revision": "0.7",
+  "revision": "0.7.1",
   "library": {
     "P000": {
       "id": "P000",
