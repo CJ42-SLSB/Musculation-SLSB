@@ -1,6 +1,6 @@
 window.MUSCU_DATA = {
   "schema": 1,
-  "revision": "0.8.3",
+  "revision": "0.8.4",
   "library": {
     "P000": {
       "id": "P000",
@@ -11,7 +11,9 @@ window.MUSCU_DATA = {
       "do": "Réception souple, genoux dans l’axe",
       "avoid": "Enchaîner des sauts incontrôlés",
       "photo": "",
-      "muscle": "Quadriceps"
+      "muscle": "Quadriceps",
+      "weighted": false,
+      "equipment": "Poids du corps"
     },
     "P001": {
       "id": "P001",
@@ -66,7 +68,9 @@ window.MUSCU_DATA = {
       "do": "Bassin fixe, jambe vers l’arrière",
       "avoid": "Tourner le bassin ou balancer le tronc",
       "photo": "",
-      "muscle": "Fessiers"
+      "muscle": "Fessiers",
+      "weighted": false,
+      "equipment": "Élastique"
     },
     "P110": {
       "id": "P110",
@@ -110,7 +114,9 @@ window.MUSCU_DATA = {
       "do": "Corps aligné, support fixe, poussée vive",
       "avoid": "Creuser le dos ou lâcher l’appui",
       "photo": "",
-      "muscle": "Pectoraux"
+      "muscle": "Pectoraux",
+      "weighted": false,
+      "equipment": "Banc stabilisé"
     },
     "P201": {
       "id": "P201",
@@ -239,21 +245,25 @@ window.MUSCU_DATA = {
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Pieds ancrés, tronc stable, genoux dans l’axe",
+      "do": "Monte la barre uniquement dans un rack équipé de sécurités, réglées et vérifiées. Sans sécurités, choisis la presse ou remplace la barre par deux haltères légers tenus le long du corps, avec l’accord de l’enseignante.",
       "avoid": "Arrondir le dos, descendre sans contrôle",
       "photo": "",
-      "muscle": "Quadriceps"
+      "muscle": "Quadriceps",
+      "weighted": true,
+      "equipment": "Barre + rack avec sécurités"
     },
     "D001": {
       "id": "D001",
-      "name": "Leg press",
+      "name": "Leg press guidée HG60",
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Dos en appui, pieds stables, amplitude maîtrisée",
+      "do": "Fais régler la HG60 en mode presse par l’enseignante. Garde le dos en appui et pousse sans verrouiller les genoux. Si la résistance de départ ne te convient pas, choisis un autre exercice.",
       "avoid": "Décoller le bassin ou claquer les genoux",
       "photo": "",
-      "muscle": "Quadriceps"
+      "muscle": "Quadriceps",
+      "weighted": true,
+      "equipment": "HG60 en configuration presse"
     },
     "D002": {
       "id": "D002",
@@ -290,14 +300,16 @@ window.MUSCU_DATA = {
     },
     "D012": {
       "id": "D012",
-      "name": "Leg curl glissé au sol",
+      "name": "Leg curl glissé au sol en pont",
       "unilateral": false,
       "iso": false,
       "complement": false,
       "do": "Bassin stable, talons glissent ensemble",
       "avoid": "Laisser tomber le bassin",
       "photo": "",
-      "muscle": "Ischio-jambiers"
+      "muscle": "Ischio-jambiers",
+      "weighted": false,
+      "equipment": "Tapis + patins ou serviette sur sol adapté"
     },
     "D100": {
       "id": "D100",
@@ -334,14 +346,16 @@ window.MUSCU_DATA = {
     },
     "D110": {
       "id": "D110",
-      "name": "Flexion de hanche poulie basse",
+      "name": "Flexion de hanche debout à la poulie basse",
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Genou vers l’avant, tronc fixe",
+      "do": "Genou vers l’avant, tronc fixe Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
       "avoid": "Balancer la jambe",
       "photo": "",
-      "muscle": "Fléchisseurs de hanche"
+      "muscle": "Fléchisseurs de hanche",
+      "weighted": true,
+      "equipment": "Poulie basse + sangle cheville"
     },
     "D111": {
       "id": "D111",
@@ -352,7 +366,9 @@ window.MUSCU_DATA = {
       "do": "Mains en appui, rapprocher les cuisses",
       "avoid": "Arrondir brutalement le dos",
       "photo": "",
-      "muscle": "Fléchisseurs de hanche"
+      "muscle": "Fléchisseurs de hanche",
+      "weighted": false,
+      "equipment": "Banc ou assise stable"
     },
     "D112": {
       "id": "D112",
@@ -374,7 +390,9 @@ window.MUSCU_DATA = {
       "do": "Enrouler le haut du tronc, nuque libre",
       "avoid": "Tirer sur la tête",
       "photo": "",
-      "muscle": "Abdominaux"
+      "muscle": "Abdominaux",
+      "weighted": true,
+      "equipment": "Disque tenu contre la poitrine"
     },
     "D201": {
       "id": "D201",
@@ -396,7 +414,9 @@ window.MUSCU_DATA = {
       "do": "Décoller légèrement le bassin sans élan",
       "avoid": "Balancer les jambes",
       "photo": "",
-      "muscle": "Abdominaux"
+      "muscle": "Abdominaux",
+      "weighted": false,
+      "equipment": "Tapis"
     },
     "D210": {
       "id": "D210",
@@ -437,10 +457,12 @@ window.MUSCU_DATA = {
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Omoplates stables, pieds ancrés, descente maîtrisée",
+      "do": "Fais régler les sécurités du banc et placer le pareur avant la série. Sans le poste sécurisé, choisis un autre exercice.",
       "avoid": "Rebondir ou décoller les fessiers",
       "photo": "",
-      "muscle": "Pectoraux"
+      "muscle": "Pectoraux",
+      "weighted": true,
+      "equipment": "Barre + banc + sécurités / pareur"
     },
     "D301": {
       "id": "D301",
@@ -473,7 +495,9 @@ window.MUSCU_DATA = {
       "do": "Dos neutre, coudes vers l’arrière",
       "avoid": "Redresser le tronc à chaque rep",
       "photo": "",
-      "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires"
+      "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
+      "weighted": true,
+      "equipment": "Barre"
     },
     "D311": {
       "id": "D311",
@@ -506,7 +530,9 @@ window.MUSCU_DATA = {
       "do": "Appuis stables, avant-bras sous les charges",
       "avoid": "Cambrer ou pousser de travers",
       "photo": "",
-      "muscle": "Deltoïdes"
+      "muscle": "Deltoïdes",
+      "weighted": true,
+      "equipment": "Haltères"
     },
     "D401": {
       "id": "D401",
@@ -521,25 +547,29 @@ window.MUSCU_DATA = {
     },
     "D402": {
       "id": "D402",
-      "name": "Élévation latérale poulie basse",
+      "name": "Élévation latérale à la poulie basse",
       "unilateral": true,
       "iso": false,
       "complement": false,
       "do": "Tronc stable, retour contrôlé",
       "avoid": "Incliner le buste pour tirer",
       "photo": "",
-      "muscle": "Deltoïdes"
+      "muscle": "Deltoïdes",
+      "weighted": true,
+      "equipment": "Poulie basse + poignée"
     },
     "D410": {
       "id": "D410",
-      "name": "Tirage vertical poulie",
+      "name": "Tirage vertical poulie haute",
       "unilateral": false,
       "iso": false,
       "complement": false,
       "do": "Tirer devant vers le thorax, épaules maîtrisées",
       "avoid": "Tirer derrière la nuque",
       "photo": "",
-      "muscle": "Grand dorsal / grand rond"
+      "muscle": "Grand dorsal / grand rond",
+      "weighted": true,
+      "equipment": "Poulie haute + barre de tirage"
     },
     "D411": {
       "id": "D411",
@@ -565,14 +595,16 @@ window.MUSCU_DATA = {
     },
     "D500": {
       "id": "D500",
-      "name": "Curl barre",
+      "name": "Curl barre debout",
       "unilateral": false,
       "iso": false,
       "complement": false,
       "do": "Coudes près du corps, poignets alignés",
       "avoid": "Balancer le tronc",
       "photo": "",
-      "muscle": "Biceps / brachial"
+      "muscle": "Biceps / brachial",
+      "weighted": true,
+      "equipment": "Barre"
     },
     "D501": {
       "id": "D501",
@@ -605,7 +637,9 @@ window.MUSCU_DATA = {
       "do": "Coudes fixes, extension contrôlée",
       "avoid": "Pousser avec les épaules",
       "photo": "",
-      "muscle": "Triceps"
+      "muscle": "Triceps",
+      "weighted": true,
+      "equipment": "Poulie haute + poignée ou barre"
     },
     "D511": {
       "id": "D511",
@@ -616,7 +650,9 @@ window.MUSCU_DATA = {
       "do": "Tronc gainé, coudes stables",
       "avoid": "Cambrer ou écarter fortement les coudes",
       "photo": "",
-      "muscle": "Triceps"
+      "muscle": "Triceps",
+      "weighted": true,
+      "equipment": "Haltère"
     },
     "D512": {
       "id": "D512",
@@ -627,7 +663,9 @@ window.MUSCU_DATA = {
       "do": "Corps aligné, coudes près du buste",
       "avoid": "Affaisser le bassin",
       "photo": "",
-      "muscle": "Triceps"
+      "muscle": "Triceps",
+      "weighted": false,
+      "equipment": "Poids du corps"
     },
     "S000": {
       "id": "S000",
@@ -638,7 +676,9 @@ window.MUSCU_DATA = {
       "do": "Pieds ancrés, genoux dans l’axe",
       "avoid": "Arrondir le dos",
       "photo": "",
-      "muscle": "Quadriceps"
+      "muscle": "Quadriceps",
+      "weighted": true,
+      "equipment": "Haltère"
     },
     "S001": {
       "id": "S001",
@@ -660,7 +700,9 @@ window.MUSCU_DATA = {
       "do": "Dos en appui, pieds stables, angle confortable",
       "avoid": "Bloquer la respiration",
       "photo": "",
-      "muscle": "Quadriceps"
+      "muscle": "Quadriceps",
+      "weighted": false,
+      "equipment": "Mur"
     },
     "S010": {
       "id": "S010",
@@ -737,7 +779,9 @@ window.MUSCU_DATA = {
       "do": "Tronc stable, mouvement des cuisses",
       "avoid": "Se balancer",
       "photo": "",
-      "muscle": "Fléchisseurs de hanche"
+      "muscle": "Fléchisseurs de hanche",
+      "weighted": false,
+      "equipment": "Banc ou assise stable"
     },
     "S111": {
       "id": "S111",
@@ -763,14 +807,16 @@ window.MUSCU_DATA = {
     },
     "S200": {
       "id": "S200",
-      "name": "Pas latéraux élastique",
+      "name": "Pas latéraux à l’élastique",
       "unilateral": false,
       "iso": false,
       "complement": false,
       "do": "Genoux dans l’axe, bassin stable",
       "avoid": "Traîner les pieds ou basculer le tronc",
       "photo": "",
-      "muscle": "Abducteurs"
+      "muscle": "Abducteurs",
+      "weighted": false,
+      "equipment": "Élastique"
     },
     "S201": {
       "id": "S201",
@@ -818,14 +864,16 @@ window.MUSCU_DATA = {
     },
     "S212": {
       "id": "S212",
-      "name": "Compression ballon entre genoux",
+      "name": "Compression de ballon entre les genoux",
       "unilateral": false,
       "iso": true,
       "complement": false,
       "do": "Tension régulière, respiration libre",
       "avoid": "Bloquer la respiration",
       "photo": "",
-      "muscle": "Adducteurs"
+      "muscle": "Adducteurs",
+      "weighted": false,
+      "equipment": "Ballon souple ou coussin ferme"
     },
     "S300": {
       "id": "S300",
@@ -858,7 +906,9 @@ window.MUSCU_DATA = {
       "do": "Épaules, bassin et jambes alignés",
       "avoid": "Laisser tomber le bassin",
       "photo": "",
-      "muscle": "Abdominaux"
+      "muscle": "Abdominaux",
+      "weighted": false,
+      "equipment": "Tapis"
     },
     "S310": {
       "id": "S310",
@@ -880,7 +930,9 @@ window.MUSCU_DATA = {
       "do": "Bassin horizontal, bras et jambe opposés",
       "avoid": "Tourner le bassin",
       "photo": "",
-      "muscle": "Érecteurs du rachis"
+      "muscle": "Érecteurs du rachis",
+      "weighted": false,
+      "equipment": "Tapis"
     },
     "S312": {
       "id": "S312",
@@ -902,7 +954,9 @@ window.MUSCU_DATA = {
       "do": "Support fixe, tronc aligné",
       "avoid": "Affaisser le bassin",
       "photo": "",
-      "muscle": "Pectoraux"
+      "muscle": "Pectoraux",
+      "weighted": false,
+      "equipment": "Banc stabilisé"
     },
     "S401": {
       "id": "S401",
@@ -917,14 +971,16 @@ window.MUSCU_DATA = {
     },
     "S402": {
       "id": "S402",
-      "name": "Chest press guidée",
+      "name": "Chest press guidée HG60",
       "unilateral": false,
       "iso": false,
       "complement": false,
       "do": "Dos en appui, poignets alignés",
       "avoid": "Décoller le dos ou claquer les coudes",
       "photo": "",
-      "muscle": "Pectoraux"
+      "muscle": "Pectoraux",
+      "weighted": true,
+      "equipment": "HG60, poignées réglées à la morphologie"
     },
     "S410": {
       "id": "S410",
@@ -968,7 +1024,9 @@ window.MUSCU_DATA = {
       "do": "Tronc stable, amplitude confortable",
       "avoid": "Cambrer",
       "photo": "",
-      "muscle": "Deltoïdes"
+      "muscle": "Deltoïdes",
+      "weighted": true,
+      "equipment": "Haltères + banc"
     },
     "S501": {
       "id": "S501",
@@ -994,14 +1052,16 @@ window.MUSCU_DATA = {
     },
     "S510": {
       "id": "S510",
-      "name": "Tirage vertical poulie",
+      "name": "Tirage vertical poulie haute",
       "unilateral": false,
       "iso": false,
       "complement": false,
       "do": "Tirer devant, contrôler le retour",
       "avoid": "Tirer derrière la nuque",
       "photo": "",
-      "muscle": "Grand dorsal / grand rond"
+      "muscle": "Grand dorsal / grand rond",
+      "weighted": true,
+      "equipment": "Poulie haute + barre de tirage"
     },
     "S511": {
       "id": "S511",
@@ -1034,18 +1094,22 @@ window.MUSCU_DATA = {
       "do": "Commence léger. Recule les hanches, garde les haltères près des jambes et remonte vite sans à-coup. Maximum : 10 kg par main (20 kg au total). Au plafond, si le geste reste facile et vif, essaie l’appui décalé avec moins de poids.",
       "avoid": "Arrondir le dos, cambrer en haut, dépasser 10 kg par main ou poursuivre si la remontée ralentit.",
       "photo": "",
-      "muscle": "Ischio-jambiers"
+      "muscle": "Ischio-jambiers",
+      "weighted": true,
+      "equipment": "Deux haltères"
     },
     "P014": {
       "id": "P014",
-      "name": "Pont ischios sur une jambe, avant-pied sur mini-step",
+      "name": "Pont ischios lesté sur une jambe, avant-pied sur mini-step",
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Pose l’avant-pied loin du bassin sur un mini-step stable, genou légèrement fléchi. Monte le bassin sans le tourner. Une fois stable, maintiens un haltère léger au bassin. Si l’appui bouge ou si le mollet limite, essaie pied à plat à la même distance.",
+      "do": "Avant-pied loin du bassin sur un mini-step stable, genou légèrement fléchi. Monte le bassin sans le tourner. Essaie d’abord à vide, puis maintiens un haltère léger au bassin. Si le mollet limite, essaie pied à plat à la même distance. Si tu ne peux pas garder l’appui et le bassin stables avec une charge, choisis les deux autres exercices avec l’enseignante.",
       "avoid": "Prendre appui sur le bord du step, relever le bassin en cambrant ou charger tant que l’appui et le bassin ne restent pas stables.",
       "photo": "",
-      "muscle": "Ischio-jambiers"
+      "muscle": "Ischio-jambiers",
+      "weighted": true,
+      "equipment": "Haltère léger + mini-step stable"
     },
     "P015": {
       "id": "P015",
@@ -1056,7 +1120,828 @@ window.MUSCU_DATA = {
       "do": "À genoux sur un tapis, chevilles maintenues et mains prêtes devant toi, bascule vers l’avant en bloc. Freine sur une courte amplitude : tes ischios travaillent en s’allongeant. Aide-toi des mains pour revenir.",
       "avoid": "Partir sans maintien fiable des chevilles, te laisser tomber, plier les hanches pour tricher ou chercher une descente explosive.",
       "photo": "",
-      "muscle": "Ischio-jambiers"
+      "muscle": "Ischio-jambiers",
+      "weighted": false,
+      "equipment": "Tapis + maintien stable des chevilles"
+    },
+    "PR01A": {
+      "id": "PR01A",
+      "name": "Goblet squat, remontée vive",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Squat bilatéral lesté.",
+      "avoid": "Décoller les talons ou sauter avec l’haltère.",
+      "photo": "",
+      "muscle": "Quadriceps",
+      "weighted": true,
+      "equipment": "Haltère; pas de saut"
+    },
+    "PR01B": {
+      "id": "PR01B",
+      "name": "Step-up dynamique, haltères",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Montée unilatérale lestée; sans impulsion du pied au sol.",
+      "avoid": "Prendre appui sur le bord du step, décoller de l’autre pied ou sauter à la descente.",
+      "photo": "",
+      "muscle": "Quadriceps",
+      "weighted": true,
+      "equipment": "Haltères + step stable"
+    },
+    "PR03A": {
+      "id": "PR03A",
+      "name": "Hip thrust chargé, montée vive",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Extension bilatérale, charge ajustable; sans cambrer en haut.",
+      "avoid": "Sauter avec le bassin ou cambrer en haut.",
+      "photo": "",
+      "muscle": "Fessiers",
+      "weighted": true,
+      "equipment": "Banc stabilisé + haltère ou barre protégée"
+    },
+    "PR03B": {
+      "id": "PR03B",
+      "name": "Fente arrière grand pas, remontée vive",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Appui unilatéral; sans saut.",
+      "avoid": "Raccourcir la fente au point de perdre l’appui avant, ou sauter avec les haltères.",
+      "photo": "",
+      "muscle": "Fessiers",
+      "weighted": true,
+      "equipment": "Haltères"
+    },
+    "PR04A": {
+      "id": "PR04A",
+      "name": "Montée de genou debout à la poulie basse",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Flexion directement résistée; départ sans élan. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
+      "avoid": "Balancer le buste ou laisser la cheville partir au retour.",
+      "photo": "",
+      "muscle": "Fléchisseurs de hanche",
+      "weighted": true,
+      "equipment": "Poulie basse + sangle cheville"
+    },
+    "PR04B": {
+      "id": "PR04B",
+      "name": "Step-up + montée de genou, haltères",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Enchaîner montée et flexion de hanche libre; la charge porte sur l’appui.",
+      "avoid": "Sauter du step, prendre l’élan sur le pied au sol ou perdre l’équilibre en haut.",
+      "photo": "",
+      "muscle": "Fléchisseurs de hanche",
+      "weighted": true,
+      "equipment": "Haltères + step stable"
+    },
+    "PR04C": {
+      "id": "PR04C",
+      "name": "Relevé de genoux assis, montée vive",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Flexion bilatérale assise; tronc stable.",
+      "avoid": "Lancer les genoux ou s’affaisser sur l’assise.",
+      "photo": "",
+      "muscle": "Fléchisseurs de hanche",
+      "weighted": false,
+      "equipment": "Banc ou assise stable"
+    },
+    "PR05A": {
+      "id": "PR05A",
+      "name": "Développé couché haltères, poussée vive",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Poussée libre; freiner avant la fin du geste.",
+      "avoid": "Rebondir en bas ou claquer les coudes en haut.",
+      "photo": "",
+      "muscle": "Pectoraux",
+      "weighted": true,
+      "equipment": "Haltères + banc"
+    },
+    "PR05B": {
+      "id": "PR05B",
+      "name": "Butterfly guidé",
+      "unilateral": false,
+      "iso": false,
+      "complement": true,
+      "do": "Rapprocher les bras en arc; complément contrôlé.",
+      "avoid": "Relâcher les poignées brutalement ou chercher une fermeture explosive.",
+      "photo": "",
+      "muscle": "Pectoraux",
+      "weighted": true,
+      "equipment": "Machine papillon"
+    },
+    "PR06A": {
+      "id": "PR06A",
+      "name": "Rowing unilatéral haltère, coude écarté",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Tirage d’un bras, tronc stabilisé; pas d’à-coups.",
+      "avoid": "Pivoter le buste ou lancer l’haltère.",
+      "photo": "",
+      "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
+      "weighted": true,
+      "equipment": "Haltère + appui stable"
+    },
+    "PR06B": {
+      "id": "PR06B",
+      "name": "Oiseau haltères assis, buste penché",
+      "unilateral": false,
+      "iso": false,
+      "complement": true,
+      "do": "Ouverture des bras, coudes quasi fixes; complément contrôlé.",
+      "avoid": "Hausser les épaules ou lancer les bras pour monter plus haut.",
+      "photo": "",
+      "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
+      "weighted": true,
+      "equipment": "Haltères + banc"
+    },
+    "PR06C": {
+      "id": "PR06C",
+      "name": "Face pull à l’élastique",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Tirage bilatéral vers le visage et rotation externe; vif sans à-coup.",
+      "avoid": "Ancrer l’élastique sur un support mobile ou cambrer.",
+      "photo": "",
+      "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
+      "weighted": false,
+      "equipment": "Élastique + ancrage fixe à hauteur du visage"
+    },
+    "PR07A": {
+      "id": "PR07A",
+      "name": "Push press haltères, sans saut",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Impulsion des jambes; descente sous contrôle, après maîtrise du développé.",
+      "avoid": "Jeter les haltères au-dessus de la tête ou cambrer.",
+      "photo": "",
+      "muscle": "Deltoïdes",
+      "weighted": true,
+      "equipment": "Haltères"
+    },
+    "PR07B": {
+      "id": "PR07B",
+      "name": "Développé strict à un bras, haltère",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Poussée unilatérale sans aide des jambes; tronc stable.",
+      "avoid": "Incliner le buste ou s’aider des jambes.",
+      "photo": "",
+      "muscle": "Deltoïdes",
+      "weighted": true,
+      "equipment": "Haltère"
+    },
+    "PR07C": {
+      "id": "PR07C",
+      "name": "Élévation en plan scapulaire à l’élastique",
+      "unilateral": false,
+      "iso": false,
+      "complement": true,
+      "do": "Élévation bras quasi tendu; complément contrôlé.",
+      "avoid": "Hausser les épaules ou dépasser l’amplitude que tu contrôles.",
+      "photo": "",
+      "muscle": "Deltoïdes",
+      "weighted": false,
+      "equipment": "Élastique"
+    },
+    "PR08A": {
+      "id": "PR08A",
+      "name": "Tirage vertical poulie haute, traction vive",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Tirage vertical avec flexion des coudes; sans balancement.",
+      "avoid": "Se pencher en arrière ou lâcher la barre au retour.",
+      "photo": "",
+      "muscle": "Grand dorsal / grand rond",
+      "weighted": true,
+      "equipment": "Poulie haute + barre de tirage"
+    },
+    "PR08B": {
+      "id": "PR08B",
+      "name": "Pullover haltère au sol",
+      "unilateral": false,
+      "iso": false,
+      "complement": true,
+      "do": "Mouvement d’épaule, coudes quasi fixes; complément contrôlé.",
+      "avoid": "Chercher une grande amplitude qui fait cambrer ou lâcher l’haltère.",
+      "photo": "",
+      "muscle": "Grand dorsal / grand rond",
+      "weighted": true,
+      "equipment": "Haltère + tapis"
+    },
+    "PR08C": {
+      "id": "PR08C",
+      "name": "Rowing élastique, coudes serrés",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Tirage horizontal vif, coudes proches du corps; sans élan.",
+      "avoid": "Tirer avec un à-coup du dos ou relâcher d’un coup.",
+      "photo": "",
+      "muscle": "Grand dorsal / grand rond",
+      "weighted": false,
+      "equipment": "Élastique + ancrage fixe"
+    },
+    "DR09C": {
+      "id": "DR09C",
+      "name": "Fente avant au poids du corps",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Appui décalé; freiner à la pose du pied.",
+      "avoid": "Laisser le genou d’appui rentrer ou rebondir.",
+      "photo": "",
+      "muscle": "Quadriceps",
+      "weighted": false,
+      "equipment": "Poids du corps"
+    },
+    "DR10A": {
+      "id": "DR10A",
+      "name": "Soulevé de terre roumain haltères",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Charnière de hanche; genoux souples, charge proche.",
+      "avoid": "Arrondir le dos ou éloigner les haltères des jambes.",
+      "photo": "",
+      "muscle": "Ischio-jambiers",
+      "weighted": true,
+      "equipment": "Haltères"
+    },
+    "DR10B": {
+      "id": "DR10B",
+      "name": "Leg curl assis à la poulie basse",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Flexion du genou isolée, hanche fléchie. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
+      "avoid": "Bouger la cuisse ou laisser le câble ramener la jambe.",
+      "photo": "",
+      "muscle": "Ischio-jambiers",
+      "weighted": true,
+      "equipment": "Poulie basse + sangle cheville"
+    },
+    "DR11A": {
+      "id": "DR11A",
+      "name": "Hip thrust barre",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Stabilise le banc, place une protection entre la barre et le bassin et garde la charge au pli des hanches.",
+      "avoid": "Cambrer en haut ou utiliser un banc qui glisse.",
+      "photo": "",
+      "muscle": "Fessiers",
+      "weighted": true,
+      "equipment": "Barre protégée + banc stabilisé"
+    },
+    "DR11B": {
+      "id": "DR11B",
+      "name": "Fente bulgare haltères, grand pas",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Extension du côté de la jambe avant, appui décalé.",
+      "avoid": "S’appuyer surtout sur la jambe arrière ou laisser rentrer le genou avant.",
+      "photo": "",
+      "muscle": "Fessiers",
+      "weighted": true,
+      "equipment": "Haltères + appui arrière stable"
+    },
+    "DR11C": {
+      "id": "DR11C",
+      "name": "Extension de hanche à quatre pattes",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Une jambe mobile, bassin fixe.",
+      "avoid": "Ouvrir le bassin ou creuser les lombaires.",
+      "photo": "",
+      "muscle": "Fessiers",
+      "weighted": false,
+      "equipment": "Tapis"
+    },
+    "DR12B": {
+      "id": "DR12B",
+      "name": "Fente arrière + montée de genou, haltères",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Flexion de hanche en fin d’enchaînement; haltères chargent l’appui.",
+      "avoid": "Prendre de l’élan ou forcer l’équilibre sur l’appui.",
+      "photo": "",
+      "muscle": "Fléchisseurs de hanche",
+      "weighted": true,
+      "equipment": "Haltères"
+    },
+    "DR13B": {
+      "id": "DR13B",
+      "name": "Gainage avec tirage de disque au sol",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "En planche, pieds écartés. Fais glisser un disque léger sous le buste, sans tourner le bassin. Change de main.",
+      "avoid": "Tourner le bassin ou tirer un disque qui accroche au sol.",
+      "photo": "",
+      "muscle": "Abdominaux",
+      "weighted": true,
+      "equipment": "Disque léger + sol adapté"
+    },
+    "DR14A": {
+      "id": "DR14A",
+      "name": "Good morning barre légère",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Charnière de hanche; dos neutre, érecteurs en stabilisation.",
+      "avoid": "Arrondir le dos, chercher la profondeur ou prendre une barre trop lourde.",
+      "photo": "",
+      "muscle": "Érecteurs du rachis",
+      "weighted": true,
+      "equipment": "Barre légère + rack si nécessaire"
+    },
+    "DR14B": {
+      "id": "DR14B",
+      "name": "Extension ventrale du tronc avec petits haltères",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Extension courte, haltères près des épaules; nuque neutre.",
+      "avoid": "Lever haut le buste, tirer sur la nuque ou creuser le bas du dos.",
+      "photo": "",
+      "muscle": "Érecteurs du rachis",
+      "weighted": true,
+      "equipment": "Petits haltères + tapis"
+    },
+    "DR14C": {
+      "id": "DR14C",
+      "name": "Bird dog",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Contrôle du tronc sur appuis opposés.",
+      "avoid": "Monter le pied trop haut ou tourner le bassin.",
+      "photo": "",
+      "muscle": "Érecteurs du rachis",
+      "weighted": false,
+      "equipment": "Tapis"
+    },
+    "DR15B": {
+      "id": "DR15B",
+      "name": "Écarté haltères au sol",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Adduction horizontale, coudes légèrement fléchis.",
+      "avoid": "Chercher à descendre sous le niveau du sol ou tendre les coudes.",
+      "photo": "",
+      "muscle": "Pectoraux",
+      "weighted": true,
+      "equipment": "Haltères + tapis"
+    },
+    "DR15C": {
+      "id": "DR15C",
+      "name": "Pompes au sol",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Poussée avec mains fixes et gainage global.",
+      "avoid": "Creuser le dos ou écarter les coudes à angle droit.",
+      "photo": "",
+      "muscle": "Pectoraux",
+      "weighted": false,
+      "equipment": "Poids du corps"
+    },
+    "DR16B": {
+      "id": "DR16B",
+      "name": "Oiseau haltères assis, buste penché",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Ouverture horizontale, coudes quasi fixes.",
+      "avoid": "Lancer les haltères ou hausser les épaules.",
+      "photo": "",
+      "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
+      "weighted": true,
+      "equipment": "Haltères + banc"
+    },
+    "DR16C": {
+      "id": "DR16C",
+      "name": "W ventral",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Rotation externe et rétraction scapulaire.",
+      "avoid": "Relever la tête ou chercher à cambrer pour décoller les bras.",
+      "photo": "",
+      "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
+      "weighted": false,
+      "equipment": "Tapis"
+    },
+    "DR17C": {
+      "id": "DR17C",
+      "name": "Élévation frontale élastique",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Flexion de l’épaule, résistance progressive.",
+      "avoid": "Se balancer ou hausser les épaules.",
+      "photo": "",
+      "muscle": "Deltoïdes",
+      "weighted": false,
+      "equipment": "Élastique"
+    },
+    "DR18B": {
+      "id": "DR18B",
+      "name": "Pullover haltère au sol",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Extension d’épaule, coudes quasi fixes.",
+      "avoid": "Descendre au-delà d’une amplitude contrôlée ou laisser les côtes s’ouvrir.",
+      "photo": "",
+      "muscle": "Grand dorsal / grand rond",
+      "weighted": true,
+      "equipment": "Haltère + tapis"
+    },
+    "DR18C": {
+      "id": "DR18C",
+      "name": "Rowing élastique, coudes serrés",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Tirage horizontal avec flexion des coudes.",
+      "avoid": "Tirer avec le tronc plutôt qu’avec les bras.",
+      "photo": "",
+      "muscle": "Grand dorsal / grand rond",
+      "weighted": false,
+      "equipment": "Élastique + ancrage fixe"
+    },
+    "DR19B": {
+      "id": "DR19B",
+      "name": "Curl marteau haltères alterné",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Prise neutre, travail alterné.",
+      "avoid": "Balancer les épaules ou incliner le tronc.",
+      "photo": "",
+      "muscle": "Biceps / brachial",
+      "weighted": true,
+      "equipment": "Haltères"
+    },
+    "DR19C": {
+      "id": "DR19C",
+      "name": "Curl concentré à l’élastique",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Unilatéral, coude calé sur la cuisse.",
+      "avoid": "Éloigner le coude de l’appui ou détendre brusquement l’élastique.",
+      "photo": "",
+      "muscle": "Biceps / brachial",
+      "weighted": false,
+      "equipment": "Élastique + banc"
+    },
+    "SR21B": {
+      "id": "SR21B",
+      "name": "Step-up bas avec haltères",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Appui dominant sur une jambe, retour contrôlé.",
+      "avoid": "Pousser avec le pied au sol ou prendre appui sur le bord du step.",
+      "photo": "",
+      "muscle": "Quadriceps",
+      "weighted": true,
+      "equipment": "Haltères + step stable"
+    },
+    "SR22A": {
+      "id": "SR22A",
+      "name": "Soulevé de terre roumain haltères",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Charnière de hanche, mouvement contrôlé.",
+      "avoid": "Arrondir le dos ou tendre les genoux à fond.",
+      "photo": "",
+      "muscle": "Ischio-jambiers",
+      "weighted": true,
+      "equipment": "Haltères"
+    },
+    "SR22B": {
+      "id": "SR22B",
+      "name": "Leg curl assis à la poulie basse",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Flexion du genou isolée. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
+      "avoid": "Bouger la cuisse ou accrocher la sangle ailleurs qu’au point prévu.",
+      "photo": "",
+      "muscle": "Ischio-jambiers",
+      "weighted": true,
+      "equipment": "Poulie basse + sangle cheville"
+    },
+    "SR22C": {
+      "id": "SR22C",
+      "name": "Pont ischios à leviers longs",
+      "unilateral": false,
+      "iso": true,
+      "complement": false,
+      "do": "Allonge-toi sur le dos, talons éloignés du bassin. Soulève légèrement le bassin et respire sans cambrer.",
+      "avoid": "Cambrer ou laisser descendre le bassin jusqu’au sol pendant le maintien.",
+      "photo": "",
+      "muscle": "Ischio-jambiers",
+      "weighted": false,
+      "equipment": "Tapis"
+    },
+    "SR23A": {
+      "id": "SR23A",
+      "name": "Hip thrust haltère",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Extension de hanche bilatérale, charge au bassin.",
+      "avoid": "Cambrer en haut ou poser l’haltère sur le ventre.",
+      "photo": "",
+      "muscle": "Fessiers",
+      "weighted": true,
+      "equipment": "Haltère + banc stabilisé"
+    },
+    "SR23B": {
+      "id": "SR23B",
+      "name": "Step-up latéral avec haltères",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Poussée unilatérale avec montée par le côté.",
+      "avoid": "Tourner le bassin ou sauter pour monter.",
+      "photo": "",
+      "muscle": "Fessiers",
+      "weighted": true,
+      "equipment": "Haltères + step stable"
+    },
+    "SR23C": {
+      "id": "SR23C",
+      "name": "Extension de hanche élastique",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Chaîne ouverte, bassin fixe.",
+      "avoid": "Tourner le bassin ou cambrer.",
+      "photo": "",
+      "muscle": "Fessiers",
+      "weighted": false,
+      "equipment": "Élastique"
+    },
+    "SR24A": {
+      "id": "SR24A",
+      "name": "Flexion de hanche allongée à la poulie basse",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Sur le dos, une cheville dans la sangle, avance le genou vers le buste sans creuser le dos. Alterne les côtés. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
+      "avoid": "Creuser le dos ou tirer brusquement sur la sangle.",
+      "photo": "",
+      "muscle": "Fléchisseurs de hanche",
+      "weighted": true,
+      "equipment": "Poulie basse + sangle cheville + tapis"
+    },
+    "SR24B": {
+      "id": "SR24B",
+      "name": "Marche sur place avec haltères",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Monter les genoux lentement; haltères chargent l’appui et la posture.",
+      "avoid": "Se pencher ou précipiter l’alternance.",
+      "photo": "",
+      "muscle": "Fléchisseurs de hanche",
+      "weighted": true,
+      "equipment": "Haltères"
+    },
+    "SR25A": {
+      "id": "SR25A",
+      "name": "Abduction debout à la poulie basse",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Abduction dynamique en chaîne ouverte. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
+      "avoid": "Pencher le buste ou tourner le pied vers le plafond.",
+      "photo": "",
+      "muscle": "Abducteurs",
+      "weighted": true,
+      "equipment": "Poulie basse + sangle cheville"
+    },
+    "SR25B": {
+      "id": "SR25B",
+      "name": "Step-down latéral avec haltère opposé à l’appui",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Stabilisation latérale du bassin sur une jambe.",
+      "avoid": "Laisser tomber le bassin ou percuter le sol du pied libre.",
+      "photo": "",
+      "muscle": "Abducteurs",
+      "weighted": true,
+      "equipment": "Haltère + step bas stable"
+    },
+    "SR26A": {
+      "id": "SR26A",
+      "name": "Adduction debout à la poulie basse",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Adduction isolée en chaîne ouverte. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
+      "avoid": "Tourner le bassin ou balancer la jambe.",
+      "photo": "",
+      "muscle": "Adducteurs",
+      "weighted": true,
+      "equipment": "Poulie basse + sangle cheville"
+    },
+    "SR26B": {
+      "id": "SR26B",
+      "name": "Fente latérale goblet",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Appui latéral avec charge, retour contrôlé.",
+      "avoid": "Laisser rentrer le genou d’appui ou pousser surtout avec l’autre pied.",
+      "photo": "",
+      "muscle": "Adducteurs",
+      "weighted": true,
+      "equipment": "Haltère"
+    },
+    "SR27A": {
+      "id": "SR27A",
+      "name": "Dead bug avec haltère léger, bras mobiles",
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "do": "Sur le dos, tiens un haltère léger à deux mains au-dessus de la poitrine. Éloigne les bras et une jambe, sans creuser le bas du dos. Alterne.",
+      "avoid": "Descendre bras ou jambe jusqu’à perdre le contact du bas du dos.",
+      "photo": "",
+      "muscle": "Abdominaux",
+      "weighted": true,
+      "equipment": "Haltère léger + tapis"
+    },
+    "SR27B": {
+      "id": "SR27B",
+      "name": "Crunch lesté",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Flexion dynamique du tronc.",
+      "avoid": "Tirer la tête ou chercher à t’asseoir.",
+      "photo": "",
+      "muscle": "Abdominaux",
+      "weighted": true,
+      "equipment": "Disque tenu contre la poitrine"
+    },
+    "SR28A": {
+      "id": "SR28A",
+      "name": "Good morning barre légère",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Charnière, érecteurs en stabilisation.",
+      "avoid": "Arrondir le dos ou partir d’emblée avec une barre lourde.",
+      "photo": "",
+      "muscle": "Érecteurs du rachis",
+      "weighted": true,
+      "equipment": "Barre légère + rack si nécessaire"
+    },
+    "SR28B": {
+      "id": "SR28B",
+      "name": "Extension ventrale du tronc avec petits haltères",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Sur le ventre, serre de petits haltères près des épaules. Décolle très légèrement le haut du buste et regarde le tapis.",
+      "avoid": "Chercher à monter haut ou à cambrer.",
+      "photo": "",
+      "muscle": "Érecteurs du rachis",
+      "weighted": true,
+      "equipment": "Petits haltères + tapis"
+    },
+    "SR29B": {
+      "id": "SR29B",
+      "name": "Écarté haltères au sol",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Adduction horizontale avec coudes quasi fixes.",
+      "avoid": "Tendre les coudes ou aller au-delà de l’amplitude confortable.",
+      "photo": "",
+      "muscle": "Pectoraux",
+      "weighted": true,
+      "equipment": "Haltères + tapis"
+    },
+    "SR30A": {
+      "id": "SR30A",
+      "name": "Tirage horizontal poulie basse, coudes ouverts",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Tirage avec flexion de coude, retour contrôlé.",
+      "avoid": "Hausser les épaules ou se balancer.",
+      "photo": "",
+      "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
+      "weighted": true,
+      "equipment": "Poulie basse + poignée de tirage"
+    },
+    "SR30B": {
+      "id": "SR30B",
+      "name": "Oiseau haltères assis, buste penché",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Ouverture horizontale, coudes quasi fixes.",
+      "avoid": "Prendre de l’élan ou hausser les épaules.",
+      "photo": "",
+      "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
+      "weighted": true,
+      "equipment": "Haltères + banc"
+    },
+    "SR30C": {
+      "id": "SR30C",
+      "name": "W ventral",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Rotation externe et rétraction scapulaire.",
+      "avoid": "Lever la tête ou cambrer pour soulever les bras.",
+      "photo": "",
+      "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
+      "weighted": false,
+      "equipment": "Tapis"
+    },
+    "SR31B": {
+      "id": "SR31B",
+      "name": "Élévation en plan scapulaire, haltères",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Abduction dans un plan légèrement en avant du buste.",
+      "avoid": "Monter trop haut ou tourner les épaules.",
+      "photo": "",
+      "muscle": "Deltoïdes",
+      "weighted": true,
+      "equipment": "Haltères"
+    },
+    "SR31C": {
+      "id": "SR31C",
+      "name": "Élévation frontale à l’élastique",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Flexion de l’épaule, autre plan de mouvement.",
+      "avoid": "Cambrer, hausser les épaules ou utiliser de l’élan.",
+      "photo": "",
+      "muscle": "Deltoïdes",
+      "weighted": false,
+      "equipment": "Élastique"
+    },
+    "SR32B": {
+      "id": "SR32B",
+      "name": "Pullover haltère léger au sol",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Sur le dos, tiens un haltère léger à deux mains. Descends les bras vers l’arrière à amplitude confortable, coudes souples, puis reviens au-dessus du buste.",
+      "avoid": "Descendre trop loin ou laisser les côtes s’ouvrir.",
+      "photo": "",
+      "muscle": "Grand dorsal / grand rond",
+      "weighted": true,
+      "equipment": "Haltère + tapis"
+    },
+    "SR32C": {
+      "id": "SR32C",
+      "name": "Rowing élastique, coudes serrés",
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "do": "Tirage horizontal avec flexion des coudes.",
+      "avoid": "Se balancer ou laisser l’élastique revenir vite.",
+      "photo": "",
+      "muscle": "Grand dorsal / grand rond",
+      "weighted": false,
+      "equipment": "Élastique + ancrage fixe"
     }
   },
   "sequences": [
@@ -1065,7 +1950,7 @@ window.MUSCU_DATA = {
       "name": "Terminale générale",
       "title": "Musculation",
       "subtitle": "Choisis ton mobile, maîtrise tes exercices et adapte ta sollicitation à tes ressentis.",
-      "rules": "Alterne avec ton coach ; prolonge la récupération si nécessaire, surtout en puissance. Contrôle les appuis, la respiration, l’amplitude et le mouvement.",
+      "rules": "Alterne avec ton coach ; prolonge la récupération si nécessaire, surtout en puissance. Contrôle les appuis, la respiration, l’amplitude et le mouvement. Les exercices « Avec charge » se font avec poids ou machine après un essai technique. L’élastique seul et le poids du corps ne comptent pas. Les exercices « Avec charge » se font avec poids ou machine après un essai technique. L’élastique seul et le poids du corps ne comptent pas.",
       "safety": "Arrête si tu ressens une douleur inhabituelle, perds le contrôle ou si le matériel n’est pas sécurisé. En isométrie, respire et respecte la durée prévue.",
       "coupleCount": 2,
       "exPerGroup": 2,
@@ -1101,9 +1986,9 @@ window.MUSCU_DATA = {
                   "name": "Quadriceps",
                   "photo": "",
                   "ids": [
-                    "P000",
-                    "P001",
-                    "P002"
+                    "PR01A",
+                    "PR01B",
+                    "P000"
                   ]
                 },
                 {
@@ -1125,8 +2010,8 @@ window.MUSCU_DATA = {
                   "name": "Fessiers",
                   "photo": "",
                   "ids": [
-                    "P100",
-                    "P101",
+                    "PR03A",
+                    "PR03B",
                     "P102"
                   ]
                 },
@@ -1134,9 +2019,9 @@ window.MUSCU_DATA = {
                   "name": "Fléchisseurs de hanche",
                   "photo": "",
                   "ids": [
-                    "P110",
-                    "P111",
-                    "P112"
+                    "PR04A",
+                    "PR04B",
+                    "PR04C"
                   ]
                 }
               ]
@@ -1149,18 +2034,18 @@ window.MUSCU_DATA = {
                   "name": "Pectoraux",
                   "photo": "",
                   "ids": [
-                    "P200",
-                    "P201",
-                    "P202"
+                    "PR05A",
+                    "PR05B",
+                    "P200"
                   ]
                 },
                 {
                   "name": "Deltoïdes postérieurs / rétracteurs scapulaires",
                   "photo": "",
                   "ids": [
-                    "P210",
-                    "P211",
-                    "P212"
+                    "PR06A",
+                    "PR06B",
+                    "PR06C"
                   ]
                 }
               ]
@@ -1173,18 +2058,18 @@ window.MUSCU_DATA = {
                   "name": "Deltoïdes",
                   "photo": "",
                   "ids": [
-                    "P300",
-                    "P301",
-                    "P302"
+                    "PR07A",
+                    "PR07B",
+                    "PR07C"
                   ]
                 },
                 {
                   "name": "Grand dorsal / grand rond",
                   "photo": "",
                   "ids": [
-                    "P310",
-                    "P311",
-                    "P312"
+                    "PR08A",
+                    "PR08B",
+                    "PR08C"
                   ]
                 }
               ]
@@ -1211,15 +2096,15 @@ window.MUSCU_DATA = {
                   "ids": [
                     "D000",
                     "D001",
-                    "D002"
+                    "DR09C"
                   ]
                 },
                 {
                   "name": "Ischio-jambiers",
                   "photo": "",
                   "ids": [
-                    "D010",
-                    "D011",
+                    "DR10A",
+                    "DR10B",
                     "D012"
                   ]
                 }
@@ -1233,9 +2118,9 @@ window.MUSCU_DATA = {
                   "name": "Fessiers",
                   "photo": "",
                   "ids": [
-                    "D100",
-                    "D101",
-                    "D102"
+                    "DR11A",
+                    "DR11B",
+                    "DR11C"
                   ]
                 },
                 {
@@ -1243,8 +2128,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "D110",
-                    "D111",
-                    "D112"
+                    "DR12B",
+                    "D111"
                   ]
                 }
               ]
@@ -1258,7 +2143,7 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "D200",
-                    "D201",
+                    "DR13B",
                     "D202"
                   ]
                 },
@@ -1266,9 +2151,9 @@ window.MUSCU_DATA = {
                   "name": "Érecteurs du rachis",
                   "photo": "",
                   "ids": [
-                    "D210",
-                    "D211",
-                    "D212"
+                    "DR14A",
+                    "DR14B",
+                    "DR14C"
                   ]
                 }
               ]
@@ -1282,8 +2167,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "D300",
-                    "D301",
-                    "D302"
+                    "DR15B",
+                    "DR15C"
                   ]
                 },
                 {
@@ -1291,8 +2176,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "D310",
-                    "D311",
-                    "D312"
+                    "DR16B",
+                    "DR16C"
                   ]
                 }
               ]
@@ -1306,8 +2191,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "D400",
-                    "D401",
-                    "D402"
+                    "D402",
+                    "DR17C"
                   ]
                 },
                 {
@@ -1315,8 +2200,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "D410",
-                    "D411",
-                    "D412"
+                    "DR18B",
+                    "DR18C"
                   ]
                 }
               ]
@@ -1330,8 +2215,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "D500",
-                    "D501",
-                    "D502"
+                    "DR19B",
+                    "DR19C"
                   ]
                 },
                 {
@@ -1366,7 +2251,7 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "S000",
-                    "S001",
+                    "SR21B",
                     "S002"
                   ]
                 },
@@ -1374,9 +2259,9 @@ window.MUSCU_DATA = {
                   "name": "Ischio-jambiers",
                   "photo": "",
                   "ids": [
-                    "S010",
-                    "S011",
-                    "S012"
+                    "SR22A",
+                    "SR22B",
+                    "SR22C"
                   ]
                 }
               ]
@@ -1389,18 +2274,18 @@ window.MUSCU_DATA = {
                   "name": "Fessiers",
                   "photo": "",
                   "ids": [
-                    "S100",
-                    "S101",
-                    "S102"
+                    "SR23A",
+                    "SR23B",
+                    "SR23C"
                   ]
                 },
                 {
                   "name": "Fléchisseurs de hanche",
                   "photo": "",
                   "ids": [
-                    "S110",
-                    "S111",
-                    "S112"
+                    "SR24A",
+                    "SR24B",
+                    "S110"
                   ]
                 }
               ]
@@ -1413,17 +2298,17 @@ window.MUSCU_DATA = {
                   "name": "Abducteurs",
                   "photo": "",
                   "ids": [
-                    "S200",
-                    "S201",
-                    "S202"
+                    "SR25A",
+                    "SR25B",
+                    "S200"
                   ]
                 },
                 {
                   "name": "Adducteurs",
                   "photo": "",
                   "ids": [
-                    "S210",
-                    "S211",
+                    "SR26A",
+                    "SR26B",
                     "S212"
                   ]
                 }
@@ -1437,8 +2322,8 @@ window.MUSCU_DATA = {
                   "name": "Abdominaux",
                   "photo": "",
                   "ids": [
-                    "S300",
-                    "S301",
+                    "SR27A",
+                    "SR27B",
                     "S302"
                   ]
                 },
@@ -1446,9 +2331,9 @@ window.MUSCU_DATA = {
                   "name": "Érecteurs du rachis",
                   "photo": "",
                   "ids": [
-                    "S310",
-                    "S311",
-                    "S312"
+                    "SR28A",
+                    "SR28B",
+                    "S311"
                   ]
                 }
               ]
@@ -1461,18 +2346,18 @@ window.MUSCU_DATA = {
                   "name": "Pectoraux",
                   "photo": "",
                   "ids": [
-                    "S400",
-                    "S401",
-                    "S402"
+                    "S402",
+                    "SR29B",
+                    "S400"
                   ]
                 },
                 {
                   "name": "Deltoïdes postérieurs / rétracteurs scapulaires",
                   "photo": "",
                   "ids": [
-                    "S410",
-                    "S411",
-                    "S412"
+                    "SR30A",
+                    "SR30B",
+                    "SR30C"
                   ]
                 }
               ]
@@ -1486,8 +2371,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "S500",
-                    "S501",
-                    "S502"
+                    "SR31B",
+                    "SR31C"
                   ]
                 },
                 {
@@ -1495,15 +2380,16 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "S510",
-                    "S511",
-                    "S512"
+                    "SR32B",
+                    "SR32C"
                   ]
                 }
               ]
             }
           ]
         }
-      }
+      },
+      "minWeighted": 4
     }
   ]
 };

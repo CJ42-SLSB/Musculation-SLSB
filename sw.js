@@ -1,4 +1,4 @@
-const CACHE='musculation-eps-0.8.3';
+const CACHE='musculation-eps-0.8.4';
 const ASSETS=['./index.html','./manifest.webmanifest','./icon.png','./icon-192.png','./app.js','./catalogue.js','./media.js','./custom-media.js','./warmup.js','./pro-data.js','./pro-visuels.js','./pro-pdf.js','./pro.js'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(ASSETS.map(path=>new Request(path,{cache:'reload'})));await self.skipWaiting();})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key!==CACHE&&key.startsWith('musculation-eps-'))await caches.delete(key);await self.clients.claim();})()));
