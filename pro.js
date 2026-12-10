@@ -21,7 +21,7 @@
   const lessons = () => modules();
   function current() {
     const st = read(), all = lessons();
-    return all.find(s => s.id === st.session) || all.at(-1);
+    return all.find(s => s.id === st.session) || all.find(s=>s.label==='S6') || all.at(-1);
   }
   function fresh() { return {mobile:'',pupils:{A:'',B:''},selected:{},notes:{},records:{}}; }
   function draft() { const s = current(); return s ? (read().drafts[s.id] ??= fresh()) : fresh(); }
@@ -205,13 +205,13 @@
   function openDetail(id,trigger) {
     const ex = exFor(id), modal=document.getElementById('modal');
     if (!ex || !modal) return;
-    const figure = window.SLSBProVisuels?.[ex.art] ?? window.SLSBProVisuels?.[id];
+    const custom=window.SLSB_PRO_MEDIA?.[id]; const figure = window.SLSBProVisuels?.[ex.art] ?? window.SLSBProVisuels?.[id];
     const reference = ex.source && /^https:\/\//.test(ex.source.url || '') ? `<p class="external-ref"><a href="${h(ex.source.url)}" target="_blank" rel="noopener noreferrer">${h(ex.source.name)} ↗</a><span> Référence du mouvement · Internet requis.</span></p>` : '';
     returnFocus=trigger || document.activeElement;
     modal.innerHTML = `<div class="dialog-back" onclick="if(event.target===this)SLSBPro.closeDetail()"><section class="dialog pro-detail" data-pro-dialog role="dialog" aria-modal="true" aria-labelledby="pro-detail-name">
       <div class="row spread"><p class="eyebrow">2de PRO · FICHE TECHNIQUE</p><button id="pro-detail-close" class="secondary small" onclick="SLSBPro.closeDetail()">Fermer ✕</button></div>
       <h2 id="pro-detail-name">${h(ex.name)}</h2>
-      ${figure ? `<div class="demo-panel"><div class="demo-header"><strong>Repères de placement</strong></div><div class="pro-figure">${figure.svg}</div><p class="demo-note">${h(figure.caption)}</p></div>` : '<p class="notice">Pas de schéma précis pour cette variante. Demande à l’enseignante de montrer le geste.</p>'}
+      ${custom ? `<div class="demo-panel"><div class="demo-header"><strong>Repères de placement</strong></div><img class="demo demo-poses" src="${h(custom.file)}" alt="${h(ex.name)}"><p class="demo-note">${h(custom.note)}</p><p class="media-credit">${h(custom.credit||'')}</p></div>` : figure ? `<div class="demo-panel"><div class="demo-header"><strong>Repères de placement</strong></div><div class="pro-figure">${figure.svg}</div><p class="demo-note">${h(figure.caption)}</p></div>` : '<p class="notice">Pas de schéma précis pour cette variante. Demande à l’enseignante de montrer le geste.</p>'}
       <div class="coach"><h3>À faire</h3>${h(ex.do)}</div><div class="coach bad"><h3>À éviter</h3>${h(ex.avoid)}</div>
       ${ex.setup&&['fenteTorsion','squatProfond','genou','gourde'].includes(id)?`<div class="notice"><strong>4 séries de 10 :</strong> ${h(ex.setup)}</div>`:''}
       ${modeText(ex) ? `<div class="notice"><strong>${h(mobile()?.method)} :</strong> ${h(modeText(ex))}</div>` : ''}${reference}</section></div>`;
@@ -311,6 +311,7 @@
     const open=document.getElementById('pro-pdf-open'), download=document.getElementById('pro-pdf-download');
     const lesson=current();
     if(!status||!links||!open||!download||!lesson)return;
+    if(!['A','B'].every(who=>String(draft().pupils[who]||'').trim())){status.textContent='Renseigne les deux prénoms (ou codes élèves) avant de créer le PDF.';links.hidden=true;return;}
     let file, share;
     try {
       const blob=window.SLSBProPDF.build(reportData(lesson,draft()));
@@ -349,7 +350,7 @@
       <ul>${choices}</ul>${training}</section><div class="row noprint"><button class="secondary" onclick="SLSBPro.setView('session')">← Retour à la séance</button>
       <button class="primary" onclick="SLSBPro.sharePDF()">Créer le PDF</button></div>
       <div id="pro-pdf-links" class="row noprint pro-pdf-exports" hidden><a id="pro-pdf-open" target="_blank" rel="noopener">Ouvrir le PDF</a><a id="pro-pdf-download">Télécharger le PDF</a></div>
-      <p class="help noprint" id="pro-pdf-status" role="status">Sur iPad, choisis « Enregistrer dans Fichiers » dans le menu Partager. Pour imprimer, ouvre le PDF puis choisis « Imprimer ».</p>`;
+      <div class="card noprint"><h3>Identification du binôme</h3><div class="fields">${['A','B'].map(who=>`<label>Prénom ou code ${who}<input value="${h(d.pupils[who]||'')}" maxlength="32" oninput="SLSBPro.setPerson('${who}',this.value)"></label>`).join('')}</div></div><p class="help noprint" id="pro-pdf-status" role="status">Sur iPad, choisis « Enregistrer dans Fichiers » dans le menu Partager. Pour imprimer, ouvre le PDF puis choisis « Imprimer ».</p>`;
   }
   function renderPage(p) {
     if (!data()) return '<div class="notice">La séquence de 2de pro n’a pas pu être chargée.</div>';

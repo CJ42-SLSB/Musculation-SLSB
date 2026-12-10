@@ -1,6 +1,6 @@
 window.MUSCU_DATA = {
   "schema": 1,
-  "revision": "0.8.4",
+  "revision": "0.9.0",
   "library": {
     "P000": {
       "id": "P000",
@@ -241,12 +241,12 @@ window.MUSCU_DATA = {
     },
     "D000": {
       "id": "D000",
-      "name": "Squat barre",
+      "name": "Squat à la barre",
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Monte la barre uniquement dans un rack équipé de sécurités, réglées et vérifiées. Sans sécurités, choisis la presse ou remplace la barre par deux haltères légers tenus le long du corps, avec l’accord de l’enseignante.",
-      "avoid": "Arrondir le dos, descendre sans contrôle",
+      "do": "Utilise un rack équipé de sécurités réglées et vérifiées. Pieds entiers, genoux dans l’axe, amplitude maîtrisée. Sans sécurités, utilise deux haltères légers avec accord de l’enseignante.",
+      "avoid": "Descendre sans contrôle, perdre les appuis ou arrondir le dos.",
       "photo": "",
       "muscle": "Quadriceps",
       "weighted": true,
@@ -254,12 +254,12 @@ window.MUSCU_DATA = {
     },
     "D001": {
       "id": "D001",
-      "name": "Leg press guidée HG60",
+      "name": "Presse à jambes guidée HG60",
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Fais régler la HG60 en mode presse par l’enseignante. Garde le dos en appui et pousse sans verrouiller les genoux. Si la résistance de départ ne te convient pas, choisis un autre exercice.",
-      "avoid": "Décoller le bassin ou claquer les genoux",
+      "do": "Fais vérifier la configuration presse par l’enseignante. Dos et bassin en appui, pieds entiers sur le plateau. Pousse puis reviens sans à-coup. Si le montage ou la résistance ne convient pas, choisis les deux autres exercices.",
+      "avoid": "Décoller le bassin, rentrer les genoux ou verrouiller brutalement.",
       "photo": "",
       "muscle": "Quadriceps",
       "weighted": true,
@@ -350,8 +350,8 @@ window.MUSCU_DATA = {
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Genou vers l’avant, tronc fixe Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
-      "avoid": "Balancer la jambe",
+      "do": "Dos à la poulie, une cheville dans la sangle, tiens un appui stable. Amène le genou devant sans bouger le bassin. Freine le retour. Fais vérifier le montage et la sangle.",
+      "avoid": "Balancer la jambe, cambrer ou laisser la poulie ramener le pied.",
       "photo": "",
       "muscle": "Fléchisseurs de hanche",
       "weighted": true,
@@ -359,12 +359,12 @@ window.MUSCU_DATA = {
     },
     "D111": {
       "id": "D111",
-      "name": "Relevé de genoux assis",
+      "name": "Relevé de genoux assis (ou suspendu si maîtrisé)",
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Mains en appui, rapprocher les cuisses",
-      "avoid": "Arrondir brutalement le dos",
+      "do": "Sur un banc stable, mains en appui, relève les genoux sans basculer le buste. La variante suspendue se fait à une barre vérifiée, sans balancement, avec accord de l’enseignante.",
+      "avoid": "Lancer les jambes ou forcer l’amplitude.",
       "photo": "",
       "muscle": "Fléchisseurs de hanche",
       "weighted": false,
@@ -776,8 +776,8 @@ window.MUSCU_DATA = {
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Tronc stable, mouvement des cuisses",
-      "avoid": "Se balancer",
+      "do": "Sur un banc stable, mains en appui, relève les genoux sans basculer le buste. Reviens en contrôlant.",
+      "avoid": "Lancer les jambes ou forcer l’amplitude.",
       "photo": "",
       "muscle": "Fléchisseurs de hanche",
       "weighted": false,
@@ -1091,7 +1091,7 @@ window.MUSCU_DATA = {
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Commence léger. Recule les hanches, garde les haltères près des jambes et remonte vite sans à-coup. Maximum : 10 kg par main (20 kg au total). Au plafond, si le geste reste facile et vif, essaie l’appui décalé avec moins de poids.",
+      "do": "Départ debout, genoux légèrement fléchis. Commence léger. Recule les hanches, garde les haltères près des jambes et remonte vite sans à-coup. Maximum : 10 kg par main (20 kg au total). Au plafond, si le geste reste facile et vif, essaie l’appui décalé avec moins de poids.",
       "avoid": "Arrondir le dos, cambrer en haut, dépasser 10 kg par main ou poursuivre si la remontée ralentit.",
       "photo": "",
       "muscle": "Ischio-jambiers",
@@ -1130,8 +1130,8 @@ window.MUSCU_DATA = {
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Squat bilatéral lesté.",
-      "avoid": "Décoller les talons ou sauter avec l’haltère.",
+      "do": "Tiens un haltère près de la poitrine. Pieds entiers au sol, genoux suivent les orteils. Remonte vivement sans décoller les pieds.",
+      "avoid": "Sauter avec l’haltère, perdre l’appui du pied ou arrondir le dos.",
       "photo": "",
       "muscle": "Quadriceps",
       "weighted": true,
@@ -1156,8 +1156,8 @@ window.MUSCU_DATA = {
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Extension bilatérale, charge ajustable; sans cambrer en haut.",
-      "avoid": "Sauter avec le bassin ou cambrer en haut.",
+      "do": "Haut du dos sur un banc stabilisé, pieds stables, charge protégée au pli de hanche. Monte en alignant le tronc et les cuisses, sans cambrer. Remontée vive mais contrôlée.",
+      "avoid": "Décoller les pieds, déplacer le banc, écraser la charge contre le bassin ou finir en hyperextension lombaire.",
       "photo": "",
       "muscle": "Fessiers",
       "weighted": true,
@@ -1178,12 +1178,12 @@ window.MUSCU_DATA = {
     },
     "PR04A": {
       "id": "PR04A",
-      "name": "Montée de genou debout à la poulie basse",
+      "name": "Flexion de hanche debout à la poulie basse",
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Flexion directement résistée; départ sans élan. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
-      "avoid": "Balancer le buste ou laisser la cheville partir au retour.",
+      "do": "Dos à la poulie, une cheville dans la sangle, tiens un appui stable. Amène le genou vers l’avant, tronc et bassin fixes. Mouvement tonique sans à-coup ; freine le retour. Fais vérifier le montage.",
+      "avoid": "Balancer la jambe, cambrer, lâcher le câble ou utiliser une sangle non adaptée.",
       "photo": "",
       "muscle": "Fléchisseurs de hanche",
       "weighted": true,
@@ -1373,11 +1373,11 @@ window.MUSCU_DATA = {
     },
     "DR10A": {
       "id": "DR10A",
-      "name": "Soulevé de terre roumain haltères",
+      "name": "Soulevé de terre roumain aux haltères",
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Charnière de hanche; genoux souples, charge proche.",
+      "do": "Départ debout, genoux légèrement fléchis. Recule le bassin, garde les haltères près des jambes et arrête la descente avant que le dos ne s’arrondisse. Remonte sans à-coup. Charge adaptée validée par l’enseignante ; commence léger. Si tu atteins le plafond pédagogique indiqué en cours, ne l’augmente pas : passe à l’appui décalé, avec moins de poids.",
       "avoid": "Arrondir le dos ou éloigner les haltères des jambes.",
       "photo": "",
       "muscle": "Ischio-jambiers",
@@ -1390,7 +1390,7 @@ window.MUSCU_DATA = {
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Flexion du genou isolée, hanche fléchie. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
+      "do": "Flexion du genou isolée, hanche fléchie. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
       "avoid": "Bouger la cuisse ou laisser le câble ramener la jambe.",
       "photo": "",
       "muscle": "Ischio-jambiers",
@@ -1403,8 +1403,8 @@ window.MUSCU_DATA = {
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Stabilise le banc, place une protection entre la barre et le bassin et garde la charge au pli des hanches.",
-      "avoid": "Cambrer en haut ou utiliser un banc qui glisse.",
+      "do": "Haut du dos sur un banc stabilisé, pieds stables, charge protégée au pli de hanche. Monte en alignant le tronc et les cuisses, sans cambrer. Freine la descente.",
+      "avoid": "Décoller les pieds, déplacer le banc, écraser la charge contre le bassin ou finir en hyperextension lombaire.",
       "photo": "",
       "muscle": "Fessiers",
       "weighted": true,
@@ -1416,12 +1416,13 @@ window.MUSCU_DATA = {
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Extension du côté de la jambe avant, appui décalé.",
-      "avoid": "S’appuyer surtout sur la jambe arrière ou laisser rentrer le genou avant.",
+      "do": "Pied arrière sur appui stable, grand pas adapté. Incline légèrement le tronc en gardant le dos neutre. Descends puis pousse surtout sur le pied avant. Alterne les côtés.",
+      "avoid": "Pousser surtout avec la jambe arrière, tourner le bassin ou laisser le genou rentrer.",
       "photo": "",
       "muscle": "Fessiers",
       "weighted": true,
-      "equipment": "Haltères + appui arrière stable"
+      "equipment": "Haltères + appui arrière stable",
+      "family": "fente"
     },
     "DR11C": {
       "id": "DR11C",
@@ -1542,11 +1543,11 @@ window.MUSCU_DATA = {
     },
     "DR16C": {
       "id": "DR16C",
-      "name": "W ventral",
+      "name": "Relevé des bras en W, allongé sur le ventre",
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Rotation externe et rétraction scapulaire.",
+      "do": "Allonge-toi sur le ventre. Plie les coudes en W, rapproche les omoplates et décolle légèrement les bras sans relever la tête ni le buste.",
       "avoid": "Relever la tête ou chercher à cambrer pour décoller les bras.",
       "photo": "",
       "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
@@ -1633,11 +1634,11 @@ window.MUSCU_DATA = {
     },
     "SR22A": {
       "id": "SR22A",
-      "name": "Soulevé de terre roumain haltères",
+      "name": "Soulevé de terre roumain aux haltères",
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Charnière de hanche, mouvement contrôlé.",
+      "do": "Départ debout, genoux légèrement fléchis. Recule le bassin, garde les haltères près des jambes et arrête la descente avant que le dos ne s’arrondisse. Remonte sans à-coup. Charge adaptée validée par l’enseignante ; commence léger. Si tu atteins le plafond pédagogique indiqué en cours, ne l’augmente pas : passe à l’appui décalé, avec moins de poids.",
       "avoid": "Arrondir le dos ou tendre les genoux à fond.",
       "photo": "",
       "muscle": "Ischio-jambiers",
@@ -1650,7 +1651,7 @@ window.MUSCU_DATA = {
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Flexion du genou isolée. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
+      "do": "Flexion du genou isolée. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
       "avoid": "Bouger la cuisse ou accrocher la sangle ailleurs qu’au point prévu.",
       "photo": "",
       "muscle": "Ischio-jambiers",
@@ -1676,8 +1677,8 @@ window.MUSCU_DATA = {
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Extension de hanche bilatérale, charge au bassin.",
-      "avoid": "Cambrer en haut ou poser l’haltère sur le ventre.",
+      "do": "Haut du dos sur un banc stabilisé, pieds stables, charge protégée au pli de hanche. Monte en alignant le tronc et les cuisses, sans cambrer. Freine la descente.",
+      "avoid": "Décoller les pieds, déplacer le banc, écraser la charge contre le bassin ou finir en hyperextension lombaire.",
       "photo": "",
       "muscle": "Fessiers",
       "weighted": true,
@@ -1741,8 +1742,8 @@ window.MUSCU_DATA = {
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Abduction dynamique en chaîne ouverte. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
-      "avoid": "Pencher le buste ou tourner le pied vers le plafond.",
+      "do": "Poulie basse, sangle de cheville vérifiée, tiens un support fixe. Écarte la jambe sans tourner la hanche ni déplacer le bassin. Retour contrôlé.",
+      "avoid": "Pencher le tronc ou balancer la jambe.",
       "photo": "",
       "muscle": "Abducteurs",
       "weighted": true,
@@ -1754,8 +1755,8 @@ window.MUSCU_DATA = {
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Stabilisation latérale du bassin sur une jambe.",
-      "avoid": "Laisser tomber le bassin ou percuter le sol du pied libre.",
+      "do": "Sur un step bas et stable, haltère dans la main opposée au pied d’appui. Fléchis lentement la jambe d’appui et effleure le sol avec l’autre pied sur le côté. Bassin horizontal, genou dans l’axe.",
+      "avoid": "Laisser tomber le bassin, pousser sur le pied libre ou percuter le sol.",
       "photo": "",
       "muscle": "Abducteurs",
       "weighted": true,
@@ -1767,7 +1768,7 @@ window.MUSCU_DATA = {
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Adduction isolée en chaîne ouverte. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
+      "do": "Adduction isolée en chaîne ouverte. Utilise uniquement une sangle de cheville conçue pour la poulie et vérifie l’attache.",
       "avoid": "Tourner le bassin ou balancer la jambe.",
       "photo": "",
       "muscle": "Adducteurs",
@@ -1780,8 +1781,8 @@ window.MUSCU_DATA = {
       "unilateral": true,
       "iso": false,
       "complement": false,
-      "do": "Appui latéral avec charge, retour contrôlé.",
-      "avoid": "Laisser rentrer le genou d’appui ou pousser surtout avec l’autre pied.",
+      "do": "Haltère près de la poitrine. Fais un pas latéral, recule les hanches du côté fléchi et garde l’autre jambe allongée. Pousse sur le pied entier pour revenir au centre.",
+      "avoid": "Forcer l’écartement, rentrer le genou ou perdre l’appui du talon.",
       "photo": "",
       "muscle": "Adducteurs",
       "weighted": true,
@@ -1880,11 +1881,11 @@ window.MUSCU_DATA = {
     },
     "SR30C": {
       "id": "SR30C",
-      "name": "W ventral",
+      "name": "Relevé des bras en W, allongé sur le ventre",
       "unilateral": false,
       "iso": false,
       "complement": false,
-      "do": "Rotation externe et rétraction scapulaire.",
+      "do": "Allonge-toi sur le ventre. Plie les coudes en W, rapproche les omoplates et décolle légèrement les bras sans relever la tête ni le buste.",
       "avoid": "Lever la tête ou cambrer pour soulever les bras.",
       "photo": "",
       "muscle": "Deltoïdes postérieurs / rétracteurs scapulaires",
@@ -1942,6 +1943,179 @@ window.MUSCU_DATA = {
       "muscle": "Grand dorsal / grand rond",
       "weighted": false,
       "equipment": "Élastique + ancrage fixe"
+    },
+    "J04D": {
+      "id": "J04D",
+      "name": "Leg extension guidé",
+      "muscle": "Quadriceps",
+      "equipment": "Machine guidée avec module d’extension du genou",
+      "do": "Aligne le genou avec le pivot. Place le rouleau juste au-dessus de la cheville, dos en appui. Tends puis freine le retour. Fais vérifier les réglages.",
+      "avoid": "Pas d’élan, de verrouillage brutal ni de retour lâché.",
+      "weighted": true,
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "photo": ""
+    },
+    "J04P": {
+      "id": "J04P",
+      "name": "Leg extension guidé — complément contrôlé",
+      "muscle": "Quadriceps",
+      "equipment": "Machine guidée avec module d’extension du genou",
+      "do": "Aligne le genou avec le pivot. Place le rouleau juste au-dessus de la cheville, dos en appui. Tends puis freine le retour. Fais vérifier les réglages. En puissance, ce complément reste contrôlé, sans recherche de vitesse.",
+      "avoid": "Pas d’élan, de verrouillage brutal ni de retour lâché.",
+      "weighted": true,
+      "unilateral": false,
+      "iso": false,
+      "complement": true,
+      "photo": "",
+      "complementLabel": "Complément contrôlé"
+    },
+    "J05D": {
+      "id": "J05D",
+      "name": "Fente arrière avec haltères",
+      "muscle": "Quadriceps",
+      "equipment": "Deux haltères légers",
+      "do": "Recule un pied, garde le pied avant stable et pousse surtout sur la jambe avant. Alterne ou travaille chaque côté.",
+      "avoid": "Ne laisse pas le genou rentrer, ne cherche pas une amplitude instable.",
+      "weighted": true,
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "photo": "",
+      "family": "fente"
+    },
+    "I02DS": {
+      "id": "I02DS",
+      "name": "Leg curl allongé à la poulie basse",
+      "muscle": "Ischio-jambiers",
+      "equipment": "Poulie basse + sangle de cheville + banc stable",
+      "do": "Allonge-toi sur le ventre, banc orienté et bloqué par l’enseignante, pieds vers la poulie. La traction doit résister à la flexion du genou. Cuisse soutenue, fléchis un genou, freine le retour. Vérifie la sangle.",
+      "avoid": "Ne pas cambrer, décoller la cuisse, lâcher le câble ou utiliser une sangle improvisée. Ne pas pratiquer si le montage n’est pas validé.",
+      "weighted": true,
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "photo": ""
+    },
+    "I03DS": {
+      "id": "I03DS",
+      "name": "Pont ischios lesté à leviers longs",
+      "muscle": "Ischio-jambiers",
+      "equipment": "Haltère léger + tapis ; mini-step stable facultatif",
+      "do": "Pieds éloignés, genoux peu fléchis. Monte le bassin sans tourner ni cambrer. Commence à deux pieds, puis essaie une jambe ou l’avant-pied sur mini-step si tu maîtrises. Stabilise l’haltère au bassin.",
+      "avoid": "Ne charge pas si le bassin ou les appuis bougent ; évite l’hyperextension du dos.",
+      "weighted": true,
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "photo": ""
+    },
+    "F02P": {
+      "id": "F02P",
+      "name": "Fente bulgare avec haltères, grand pas",
+      "muscle": "Fessiers",
+      "equipment": "Haltères + appui arrière bas et stable",
+      "do": "Pied arrière sur appui stable, grand pas adapté. Incline légèrement le tronc en gardant le dos neutre. Descends puis pousse surtout sur le pied avant. Alterne les côtés. Remonte vivement sans saut.",
+      "avoid": "Pousser surtout avec la jambe arrière, tourner le bassin ou laisser le genou rentrer.",
+      "weighted": true,
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "photo": "",
+      "family": "fente"
+    },
+    "F03DS": {
+      "id": "F03DS",
+      "name": "Extension de hanche debout à la poulie basse",
+      "muscle": "Fessiers",
+      "equipment": "Poulie basse + sangle de cheville",
+      "do": "Face à la poulie, tiens un support fixe. Bassin face, recule la jambe sans modifier le dos. Contrôle le retour. Vérifie la sangle et l’installation.",
+      "avoid": "Ne tourne pas le bassin, ne creuse pas les lombaires, ne prends pas d’élan.",
+      "weighted": true,
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "photo": ""
+    },
+    "F03P": {
+      "id": "F03P",
+      "name": "Extension de hanche à la poulie — complément contrôlé",
+      "muscle": "Fessiers",
+      "equipment": "Poulie basse + sangle de cheville",
+      "do": "Face à la poulie, tiens un support fixe. Bassin face, recule la jambe sans modifier le dos. Contrôle le retour. Vérifie la sangle et l’installation. Pas de recherche de vitesse sur la poulie.",
+      "avoid": "Ne tourne pas le bassin, ne creuse pas les lombaires, ne prends pas d’élan.",
+      "weighted": true,
+      "unilateral": true,
+      "iso": false,
+      "complement": true,
+      "photo": "",
+      "complementLabel": "Complément contrôlé"
+    },
+    "H02PD": {
+      "id": "H02PD",
+      "name": "Relevé de jambe tendue au sol",
+      "muscle": "Fléchisseurs de hanche",
+      "equipment": "Tapis",
+      "do": "Sur le dos, une jambe pliée pied au sol, l’autre tendue. Monte la jambe tendue jusqu’à une hauteur contrôlée, bassin fixe. Alterne.",
+      "avoid": "Ne creuse pas le dos, ne donne pas d’élan et ne force pas l’amplitude.",
+      "weighted": false,
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "photo": ""
+    },
+    "H03P": {
+      "id": "H03P",
+      "name": "Relevé de genoux suspendu",
+      "muscle": "Fléchisseurs de hanche",
+      "equipment": "Barre de traction fixe",
+      "do": "Suspends-toi à une barre adaptée et vérifiée. Épaules actives, monte les genoux vers l’avant sans balancement. Redescends lentement. Si tu ne peux pas rester suspendu, fais valider une variante assise.",
+      "avoid": "Ne te balance pas, ne saute pas pour t’accrocher et ne force pas les épaules.",
+      "weighted": false,
+      "unilateral": false,
+      "iso": false,
+      "complement": false,
+      "photo": ""
+    },
+    "H04S": {
+      "id": "H04S",
+      "name": "Montée de genou à l’élastique",
+      "muscle": "Fléchisseurs de hanche",
+      "equipment": "Élastique intact + appui stable",
+      "do": "Élastique bas solidement fixé et adapté au pied, amène le genou vers l’avant. Reste vertical et contrôle le retour. Fais vérifier l’ancrage.",
+      "avoid": "Ne laisse pas l’élastique glisser, ne cambre pas, ne te balance pas.",
+      "weighted": false,
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "photo": ""
+    },
+    "A01S": {
+      "id": "A01S",
+      "name": "Adduction de hanche allongée",
+      "muscle": "Adducteurs",
+      "equipment": "Tapis (sans charge externe)",
+      "do": "Allongé sur le côté, jambe du dessus fléchie et pied posé devant la jambe du dessous. Monte légèrement la jambe inférieure tendue, bassin fixe, puis freine le retour.",
+      "avoid": "Ne tourne pas le bassin ni ne soulève la jambe supérieure à la place.",
+      "weighted": false,
+      "unilateral": true,
+      "iso": false,
+      "complement": false,
+      "photo": ""
+    },
+    "A03S": {
+      "id": "A03S",
+      "name": "Planche latérale, appui face interne du pied",
+      "muscle": "Adducteurs",
+      "equipment": "Banc bas stable + tapis",
+      "do": "Avant-bras sous l’épaule, pied supérieur en appui par sa face interne sur le banc. Soulève le bassin ; garde tête, tronc et jambe alignés. Version plus facile : genou supérieur soutenu. Alterne les côtés.",
+      "avoid": "Ne laisse pas tomber le bassin, ne prends pas appui sur la cheville si douloureux ; ne fais pas de levier long sans maîtrise.",
+      "weighted": false,
+      "unilateral": true,
+      "iso": true,
+      "complement": false,
+      "photo": ""
     }
   },
   "sequences": [
@@ -1950,7 +2124,7 @@ window.MUSCU_DATA = {
       "name": "Terminale générale",
       "title": "Musculation",
       "subtitle": "Choisis ton mobile, maîtrise tes exercices et adapte ta sollicitation à tes ressentis.",
-      "rules": "Alterne avec ton coach ; prolonge la récupération si nécessaire, surtout en puissance. Contrôle les appuis, la respiration, l’amplitude et le mouvement. Les exercices « Avec charge » se font avec poids ou machine après un essai technique. L’élastique seul et le poids du corps ne comptent pas. Les exercices « Avec charge » se font avec poids ou machine après un essai technique. L’élastique seul et le poids du corps ne comptent pas.",
+      "rules": "Choisis 2 couples, 2 exercices différents par groupe, dont au moins 1 avec charge par groupe (4 sur 8 au minimum). Les élastiques seuls et le poids du corps ne comptent pas. Évite de cumuler deux fentes du même type. Alterne avec ton coach ; contrôle appuis, respiration et amplitude. Les charges et les réglages sont validés par l’enseignante.",
       "safety": "Arrête si tu ressens une douleur inhabituelle, perds le contrôle ou si le matériel n’est pas sécurisé. En isométrie, respire et respecte la durée prévue.",
       "coupleCount": 2,
       "exPerGroup": 2,
@@ -1987,7 +2161,7 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "PR01A",
-                    "PR01B",
+                    "J04P",
                     "P000"
                   ]
                 },
@@ -2011,8 +2185,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "PR03A",
-                    "PR03B",
-                    "P102"
+                    "F02P",
+                    "F03P"
                   ]
                 },
                 {
@@ -2020,8 +2194,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "PR04A",
-                    "PR04B",
-                    "PR04C"
+                    "H02PD",
+                    "H03P"
                   ]
                 }
               ]
@@ -2095,8 +2269,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "D000",
-                    "D001",
-                    "DR09C"
+                    "J04D",
+                    "J05D"
                   ]
                 },
                 {
@@ -2104,8 +2278,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "DR10A",
-                    "DR10B",
-                    "D012"
+                    "I02DS",
+                    "I03DS"
                   ]
                 }
               ]
@@ -2120,7 +2294,7 @@ window.MUSCU_DATA = {
                   "ids": [
                     "DR11A",
                     "DR11B",
-                    "DR11C"
+                    "F03DS"
                   ]
                 },
                 {
@@ -2128,7 +2302,7 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "D110",
-                    "DR12B",
+                    "H02PD",
                     "D111"
                   ]
                 }
@@ -2250,9 +2424,9 @@ window.MUSCU_DATA = {
                   "name": "Quadriceps",
                   "photo": "",
                   "ids": [
-                    "S000",
+                    "D001",
                     "SR21B",
-                    "S002"
+                    "S000"
                   ]
                 },
                 {
@@ -2260,8 +2434,8 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "SR22A",
-                    "SR22B",
-                    "SR22C"
+                    "I02DS",
+                    "I03DS"
                   ]
                 }
               ]
@@ -2275,16 +2449,16 @@ window.MUSCU_DATA = {
                   "photo": "",
                   "ids": [
                     "SR23A",
-                    "SR23B",
-                    "SR23C"
+                    "DR11B",
+                    "F03DS"
                   ]
                 },
                 {
                   "name": "Fléchisseurs de hanche",
                   "photo": "",
                   "ids": [
-                    "SR24A",
-                    "SR24B",
+                    "D110",
+                    "H04S",
                     "S110"
                   ]
                 }
@@ -2307,9 +2481,9 @@ window.MUSCU_DATA = {
                   "name": "Adducteurs",
                   "photo": "",
                   "ids": [
-                    "SR26A",
+                    "A01S",
                     "SR26B",
-                    "S212"
+                    "A03S"
                   ]
                 }
               ]

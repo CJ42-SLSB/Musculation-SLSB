@@ -5,6 +5,11 @@
   const ace = (n, slug) => ref('ACE : démonstration du mouvement de référence', 'https://www.acefitness.org/resources/everyone/exercise-library/'+n+'/'+slug+'/');
   const nhs = ref('NHS Devon : exercices de stabilité du tronc', 'https://childrenandfamilyhealthdevon.nhs.uk/resources/core-stability-activities/');
   const exercises = {
+    pontFessier:{name:'Pont fessier au sol',do:'Sur le dos, pieds proches du bassin, genoux pliés. Monte le bassin en poussant sur les talons, puis reviens.',avoid:'Cambrer en haut ou déplacer les pieds.',emom:'10 montées vives et contrôlées.',amrap:'Descends en 3 s, sans reposer complètement si tu gardes le contrôle.',hold:'Tiens en haut, bassin stable, respire.'},
+    pontIschios:{name:'Pont ischios à leviers longs',do:'Sur le dos, éloigne les pieds du bassin, genoux peu fléchis. Monte le bassin sans cambrer. Commence à deux pieds.',avoid:'Replier fortement les genoux, cambrer ou laisser tourner le bassin.',emom:'10 montées toniques sans à-coup.',amrap:'Redescends en 3 s, arrête si le bassin bouge.',hold:'Tiens le bassin levé, pieds éloignés, sans retenir la respiration.'},
+    wVentral:{name:'Relevé des bras en W, allongé sur le ventre',do:'Sur le ventre, front près du tapis, coudes pliés en W. Décolle légèrement les bras en gardant les épaules basses.',avoid:'Cambrer, hausser les épaules ou lancer les bras.',emom:'10 répétitions contrôlées : activation, pas recherche de vitesse.',amrap:'Repose doucement les bras en 3 s.',hold:'Maintiens les bras légèrement levés, sans crispation.'},
+    extensionCourte:{name:'Extension ventrale courte du tronc',do:'Sur le ventre, jambes au sol, mains près des épaules. Décolle légèrement le haut du tronc, nuque longue.',avoid:'Lever haut les jambes ou la tête, ou cambrer fortement.',emom:'10 petites montées maîtrisées, sans à-coup.',amrap:'Descends lentement en 3 s.',hold:'Tiens une petite amplitude confortable en respirant.'},
+
     fenteTorsion:{
       name:'Fente avec rotation du buste', do:'Pose le pied avant en entier. En fente, ouvre la poitrine vers la jambe avant puis reviens. Tourne sans forcer et garde le bassin stable.',
       avoid:'Forcer la rotation du genou ou perdre l’équilibre.', setup:'10 répétitions au total : 5 de chaque côté. Une fente avec rotation, puis retour debout = 1 répétition.'
@@ -156,7 +161,8 @@
       groups:[G('mobilite','Mobilité','fenteTorsion','squatProfond'),G('jambes','Jambes','bulgare','squat'),G('bras','Bras','pompes','militaire'),G('dos','Dos','bird','superman'),G('abdos','Abdos','mountain','dead')]},
     {id:'3-decembre',label:'S6',context:'Salle de gym au sol. Pas de charges : tapis, gourde, élastique et step bas selon le poste.',
       plan:[['10 min','Échauffement'],['8 min','Mobilité'],['8 min','Cardio'],['8 min','Essais et installation'],['4 × 12 min','Renforcement'],['8 min','Bilan et rangement']],
-      groups:[G('mobilite','Mobilité','genou','gourde'),G('cardio','Cardio','burpee','stepjump'),G('jambes','Jambes','horloge','glisse'),G('bras','Bras','curl','pike'),G('dos','Dos','superman','bird'),G('abdos','Abdos','crunch','pedalo')]}
+      groups:[G('mobilite','Mobilité','genou','gourde'),G('cardio','Cardio','burpee','stepjump'),G('jambes','Jambes','horloge','glisse'),G('bras','Bras','curl','pike'),G('dos','Dos','superman','bird'),G('abdos','Abdos','crunch','pedalo')]},
+    {id:'S7',label:'S7',context:'Nouvelle proposition : renforcement sans charge. Sélectionne la fiche indiquée par ton enseignante.',plan:[['10 min','Échauffement'],['8 min','Mobilité'],['5 min','Essais et installation'],['4 × 15 min','Renforcement'],['7 min','Bilan et rangement']],groups:[G('mobilite','Mobilité','genou','gourde'),G('jambes','Jambes','pontFessier','pontIschios'),G('bras','Pecs / épaules','pompes','pike'),G('dos','Dos','wVentral','extensionCourte'),G('abdos','Abdos','crunch','dead')]}
   ];
   const mobiles = [
     {id:'emom',name:'Puissance',method:'EMOM',short:'10 répétitions',rule:'Fais 10 répétitions propres au début de ta minute, puis récupère jusqu’au relais. Bouge vite quand tu maîtrises le geste.'},
